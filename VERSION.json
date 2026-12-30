@@ -1,8 +1,8 @@
 {
  "app": "Crowdol website",
  "major": 1,
- "iteration": 12,
- "version": "1.12",
+ "iteration": 13,
+ "version": "1.13",
  "date": "2026-12-30",
  "history": [
   {
@@ -69,6 +69,11 @@
    "version": "1.12",
    "date": "2026-12-30",
    "note": "Old WordPress images: the site keeps its own copy in Netlify Blobs, served at the same /wp-content/uploads/ addresses; Copy old files button on the Media page; WP_UPLOADS_ORIGIN only needed until the copy is done"
+  },
+  {
+   "version": "1.13",
+   "date": "2026-12-30",
+   "note": "Subscriber CSV import: one read and one batched write per 100 people, so large files finish inside Netlify's time limit; progress shown, carries on from where it stopped; clearer message when the server takes too long"
   }
  ]
 }

@@ -64,7 +64,7 @@ export async function api(name, body) {
   const t = await S.user.getIdToken();
   const r = await fetch('/.netlify/functions/' + name, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + t }, body: JSON.stringify(body || {}) });
   let j = {}; try { j = await r.json(); } catch (e) { }
-  if (!r.ok) throw new Error(j.error || (r.status === 404 ? `The ${name} service is not deployed yet.` : 'The server did not answer. Try again.'));
+  if (!r.ok) throw new Error(j.error || (r.status === 404 ? `The ${name} service is not deployed yet.` : [502, 504].includes(r.status) ? 'The server took too long to answer. Try again with a smaller file.' : `The server did not answer (${r.status}). Try again.`));
   return j;
 }
 

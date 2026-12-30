@@ -58,8 +58,17 @@ export async function subscribersView(main) {
     const ei = head.findIndex(h => /e-?mail/.test(h)), ni = head.findIndex(h => /name/.test(h)), ti = head.findIndex(h => /tag|list|group/.test(h));
     if (ei < 0) return toast('No email column found in the file.', true);
     const people = rows.slice(1).map(r => ({ email: (r[ei] || '').trim(), name: ni >= 0 ? (r[ni] || '').trim() : '', tags: [...(ti >= 0 ? (r[ti] || '').split(/[|,]/) : []), t.value].map(x => x.trim().toLowerCase()).filter(Boolean) })).filter(p => valid(p.email));
-    try { let added = 0; for (let i = 0; i < people.length; i += 200) { const r = await api('subscribers', { action: 'import', people: people.slice(i, i + 200), confirm: confirmMail.checked }); added += r.added || 0; }
-      toast(`${added} added, ${people.length - added} were already on the list.`); subscribersView(main); } catch (err) { toast(err.message, true); }
+    if (!people.length) return toast('No valid email addresses found in the file.', true);
+    // 1.13: sends 100 at a time (20 when confirmation emails go out) and carries on from where the server stopped
+    let added = 0, i = 0; const size = confirmMail.checked ? 20 : 100;
+    try {
+      while (i < people.length) {
+        toast(`Importing… ${i} of ${people.length}`);
+        const r = await api('subscribers', { action: 'import', people: people.slice(i, i + size), confirm: confirmMail.checked });
+        added += r.added || 0; i += Math.max(1, r.done || Math.min(size, people.length - i));
+      }
+      toast(`${added} added, ${people.length - added} were already on the list or left it earlier.`); subscribersView(main);
+    } catch (err) { toast(`${err.message} ${added} were added before it stopped; import the same file again to add the rest.`, true); subscribersView(main); }
   };
   const exp = () => download(`crowdol-subscribers-${new Date().toISOString().slice(0, 10)}.csv`, [['email', 'name', 'status', 'tags', 'joined', 'source'], ...pick().map(s => [s.email, s.name, s.status, (s.tags || []).join('|'), fdate(s.confirmedAt || s.at), s.source])].map(r => r.map(csvCell).join(',')).join('\r\n'));
   main.replaceChildren(el('div', { class: 'head' }, el('h1', { text: 'Subscribers' }), el('div', { class: 'row' }, el('button', { type: 'button', text: 'Add a subscriber', onclick: add }), el('button', { type: 'button', class: 'ghost', text: 'Import CSV', onclick: imp }), el('button', { type: 'button', class: 'ghost', text: 'Download CSV', onclick: exp }))),
