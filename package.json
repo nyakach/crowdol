@@ -1,0 +1,16 @@
+{
+  "name": "crowdol-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node generator/generate.mjs",
+    "test": "node test/run.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0",
+    "firebase-admin": "^12.7.0",
+    "sanitize-html": "^2.13.1",
+    "turndown": "^7.2.0",
+    "turndown-plugin-gfm": "^1.0.2"
+  }
+}

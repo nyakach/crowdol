@@ -1,0 +1,74 @@
+{
+ "app": "Crowdol website",
+ "major": 1,
+ "iteration": 12,
+ "version": "1.12",
+ "date": "2026-12-30",
+ "history": [
+  {
+   "version": "1.0",
+   "date": "2026-12-27",
+   "note": "New crowdol.com: rebuilt site, blog and pages at their WordPress addresses, SEO and AI-search markup, admin with team roles, newsletter tool"
+  },
+  {
+   "version": "1.1",
+   "date": "2026-12-27",
+   "note": "Phone menu icon (opens a full-screen menu, expandable Services and About), admin menu icon on phones, newsletter pages, Netlify functions"
+  },
+  {
+   "version": "1.2",
+   "date": "2026-12-27",
+   "note": "Brand colours across the site: coloured title bands with the gold ring mark, slogan strip, gold accents, blue and gold home sections, navy newsletter and footer; new webinar page with its own registration form, calendar file and confirmation email"
+  },
+  {
+   "version": "1.3",
+   "date": "2026-12-27",
+   "note": "Menu order: Home, About Us, Services, Crowdol Pulse, Crowdol Webinar, Insights, Contacts"
+  },
+  {
+   "version": "1.4",
+   "date": "2026-12-27",
+   "note": "New home page: outcome-led hero with an example Pulse result, client logo strip and facts, verb-led service cards, who we work with, five-question process, Pulse areas, learn tiles, FAQs and a closing invitation"
+  },
+  {
+   "version": "1.5",
+   "date": "2026-12-27",
+   "note": "Home: removed the four facts under the client logos"
+  },
+  {
+   "version": "1.6",
+   "date": "2026-12-30",
+   "note": "Transparent favicons (the blue Crowdol mark), blue home-screen icon, new social share image"
+  },
+  {
+   "version": "1.7",
+   "date": "2026-12-30",
+   "note": "AI search: llms.txt and the organisation data now list Crowdol Soko and Crowdolytics alongside Crowdol Pulse"
+  },
+  {
+   "version": "1.8",
+   "date": "2026-12-30",
+   "note": "Crowdolytics address is analytics.crowdol.com in llms.txt and the organisation data"
+  },
+  {
+   "version": "1.9",
+   "date": "2026-12-30",
+   "note": "Firestore rules fix: the role helper was named \"is\", a reserved word, so the rules would not compile; renamed to hasRole, plus clearer brackets and safer field access in redirects"
+  },
+  {
+   "version": "1.10",
+   "date": "2026-12-30",
+   "note": "Build scripts moved from build/ to generator/: Netlify drag-and-drop uploads leave out folders named build, so the build could not find generate.mjs"
+  },
+  {
+   "version": "1.11",
+   "date": "2026-12-30",
+   "note": "Admin Firebase web settings come from FIREBASE_WEB_CONFIG in Netlify, served as /admin/config.js by a function, so a new deploy never wipes them"
+  },
+  {
+   "version": "1.12",
+   "date": "2026-12-30",
+   "note": "Old WordPress images: the site keeps its own copy in Netlify Blobs, served at the same /wp-content/uploads/ addresses; Copy old files button on the Media page; WP_UPLOADS_ORIGIN only needed until the copy is done"
+  }
+ ]
+}

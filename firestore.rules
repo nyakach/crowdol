@@ -1,0 +1,104 @@
+rules_version = '2';
+// crowdol.com: who can read and change what in the website admin.
+// Roles live in team/{email}: owner, admin, editor, author, marketer. The first owners are listed in bootOwners()
+// (keep it the same as OWNER_EMAILS in site/admin/config.js). Subscribers, sending, media uploads, enquiries and
+// publishing go through the Netlify functions, which use the admin SDK and check the role themselves.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function bootOwners() { return ['nyakach@crowdol.com']; }
+    function signed() { return request.auth != null && request.auth.token.email != null
+      && (request.auth.token.email_verified == true || request.auth.token.firebase.sign_in_provider == 'google.com'); }
+    function em() { return request.auth.token.email.lower(); }
+    function tref() { return /databases/$(database)/documents/team/$(em()); }
+    function role() { return !signed() ? 'none' : ((em() in bootOwners()) ? 'owner' : (exists(tref()) ? get(tref()).data.role : 'none')); }
+    function hasRole(list) { return role() in list; }
+    function member() { return hasRole(['owner', 'admin', 'editor', 'author', 'marketer']); }
+    function editor() { return hasRole(['owner', 'admin', 'editor']); }
+    function admin() { return hasRole(['owner', 'admin']); }
+    function market() { return hasRole(['owner', 'admin', 'marketer']); }
+    function nd() { return request.resource.data; }
+    function od() { return resource.data; }
+    function only(keys) { return nd().diff(od()).affectedKeys().hasOnly(keys); }
+    function contentOk(d) {
+      return d.title is string && d.title.size() > 0 && d.title.size() <= 200 && d.slug is string && d.slug.size() <= 120 && d.slug.matches('^[a-z0-9-]*$')
+        && d.html is string && d.html.size() < 900000
+        && d.status in ['draft', 'review', 'changes', 'scheduled', 'published', 'redirected', 'trash'];
+    }
+    function mine() { return nd().authorUid == request.auth.uid; }
+    function draftish(s) { return s in ['draft', 'review', 'changes', 'trash']; }
+
+    // posts: editors do anything; authors write their own, and only up to "waiting for review"
+    match /posts/{id} {
+      allow read: if member();
+      allow create: if contentOk(nd()) && (editor() || (hasRole(['author']) && mine() && nd().status in ['draft', 'review']));
+      allow update: if contentOk(nd()) && (editor()
+        || (hasRole(['author']) && od().get('authorUid', '') == request.auth.uid && mine() && draftish(od().status) && draftish(nd().status)));
+      allow delete: if editor();
+    }
+    match /pages/{id} {
+      allow read: if member();
+      allow create, update: if editor() && contentOk(nd());
+      allow delete: if editor();
+    }
+    // categories and tags: authors may add a new tag from the editor
+    match /terms/{id} {
+      allow read: if member();
+      allow create: if editor() || (member() && nd().kind == 'tag' && id == 'tag_' + nd().slug);
+      allow update, delete: if editor();
+    }
+    match /people/{id} {
+      allow read: if member();
+      allow write: if editor();
+    }
+    match /media/{id} {
+      allow read: if member();
+      allow update: if member() && only(['alt', 'title']);
+      allow delete: if editor();
+    }
+    match /redirects/{id} {
+      allow read: if member();
+      allow write: if editor() && (request.resource == null || (nd()['from'] is string && nd()['from'].matches('^/.*') && nd()['to'] is string && nd()['to'].size() > 0));
+    }
+    match /settings/{id} {
+      allow read: if member();
+      allow write: if admin();
+    }
+    // the team: owners and admins manage it; only owners add, change or remove owners; nobody removes themselves
+    match /team/{e} {
+      allow read: if member();
+      allow create, update: if admin() && e == e.lower() && nd().role in ['owner', 'admin', 'editor', 'author', 'marketer']
+        && (nd().role != 'owner' || role() == 'owner') && (resource == null || od().role != 'owner' || role() == 'owner');
+      allow delete: if admin() && e != em() && (od().role != 'owner' || role() == 'owner');
+    }
+    // newsletter: subscribers are added by the subscribe function (double opt-in); marketing edits tags and status
+    match /subscribers/{id} {
+      allow read: if market();
+      allow update: if market() && only(['name', 'tags', 'status', 'updatedBy', 'updatedAt'])
+        && nd().status in ['pending', 'subscribed', 'unsubscribed', 'bounced', 'complained']
+        // nobody can re-subscribe someone who unsubscribed or complained, except the person themselves (by email)
+        && !(od().status in ['unsubscribed', 'complained'] && nd().status in ['subscribed', 'pending']);
+      allow delete: if admin();
+    }
+    // campaigns: written here; scheduling, sending and results only by the newsletter function
+    match /campaigns/{id} {
+      allow read: if market();
+      allow create: if market() && nd().status == 'draft' && nd().subject is string && nd().subject.size() <= 150 && nd().html is string && nd().html.size() < 500000;
+      allow update: if market() && od().status in ['draft', 'scheduled', 'cancelled']
+        && nd().diff(od()).affectedKeys().hasOnly(['subject', 'preheader', 'fromName', 'replyTo', 'html', 'audience', 'postId', 'updatedBy', 'updatedAt', 'status', 'createdBy', 'createdAt'])
+        && (nd().status == 'draft' || nd().status == od().status) && nd().html.size() < 500000;
+      allow delete: if market() && od().status in ['draft', 'cancelled'];
+    }
+    match /enquiries/{id} {
+      allow read: if market();
+      allow update: if market() && only(['status', 'by', 'updatedAt']) && nd().status in ['new', 'replied', 'won', 'closed'];
+      allow delete: if admin();
+    }
+    match /builds/{id} {
+      allow read: if editor();
+    }
+    // server only: email events, rate limits
+    match /{other=**} {
+      allow read, write: if false;
+    }
+  }
+}
