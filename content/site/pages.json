@@ -1,0 +1,242 @@
+[
+ {
+  "slug": "",
+  "title": "Crowdol",
+  "template": "home",
+  "seo": {
+   "t": "Crowdol | Strategic Communications, PR and Marketing in Kenya",
+   "d": "Crowdol is a strategic communications, PR and marketing consultancy in Kisumu, Kenya. We help organisations decide what to say, to whom, and why, then deliver it.",
+   "k": "strategic communications Kenya"
+  },
+  "ai": {
+   "summary": "Crowdol is a strategic communications, public relations and marketing consultancy headquartered in Kisumu, Kenya. It helps businesses, development organisations, institutions and government agencies decide what to say, to whom, and why, and delivers strategy, media relations, brands, content, campaigns and events from one team.",
+   "faqs": [
+    {
+     "q": "What does Crowdol do?",
+     "a": "Crowdol plans and delivers communication for organisations: communications strategy, public relations and reputation management, marketing and brand development, content production, development communications and event campaigns. Each of its six divisions has a signature product with defined deliverables."
+    },
+    {
+     "q": "Where is Crowdol based?",
+     "a": "Crowdol is headquartered in Kisumu, Kenya, and works with clients across Kenya and beyond."
+    },
+    {
+     "q": "Who does Crowdol work with?",
+     "a": "SMEs and growing businesses, corporates and institutions, NGOs and development programmes, government agencies, and event hosts and start-ups."
+    },
+    {
+     "q": "How can I check my organisation's communication for free?",
+     "a": "Take the free Crowdol Pulse check at pulse.crowdol.com. It scores your communication across nine areas and shows the results straight away."
+    },
+    {
+     "q": "How does working with Crowdol start?",
+     "a": "With a free 30-minute conversation about what your organisation needs people to understand. We then propose the right engagement, usually one of our six signature products, with clear deliverables, a timeline and the results it should deliver."
+    },
+    {
+     "q": "Do you only work in Kisumu?",
+     "a": "No. Crowdol is based in Kisumu and works with organisations across Kenya, with work delivered in person or online."
+    }
+   ]
+  },
+  "html": "{{home-hero}}\n{{home-trust}}\n{{home-services}}\n{{home-audiences}}\n{{home-how}}\n{{home-pulse}}\n{{home-insights}}\n{{testimonials}}\n{{home-learn}}\n{{faq}}\n{{home-next}}"
+ },
+ {
+  "slug": "about-us",
+  "title": "About Crowdol",
+  "template": "page",
+  "seo": {
+   "t": "About Crowdol: Strategic Communications from Kisumu, Kenya",
+   "d": "Crowdol began as Amazing Kisumu, a platform for telling fuller, fairer stories about the city. Today it is a communications and PR consultancy working across Kenya and beyond.",
+   "k": "about Crowdol"
+  },
+  "ai": {
+   "summary": "Crowdol began in 2011 as Amazing Kisumu, a platform that told fuller and fairer stories about Kisumu and its people. It became Crowdol Ltd in 2022 and today is a strategic communications, PR and marketing consultancy whose mission is to help organisations decide what to say, to whom, and why.",
+   "faqs": [
+    {
+     "q": "What is Crowdol's mission?",
+     "a": "We help organisations decide what to say, to whom, and why: to communicate with clarity, build lasting relationships with their audiences, strengthen their reputations and achieve their objectives."
+    },
+    {
+     "q": "What is Crowdol's vision?",
+     "a": "To become a leading African strategic communications and public relations consultancy, recognised for shaping narratives, building trusted brands and connecting organisations with the people who matter."
+    },
+    {
+     "q": "What are Crowdol's values?",
+     "a": "Integrity (honest communication and responsible representation), Excellence (professional standards and quality delivery), Accountability (we measure and take responsibility for outcomes) and Creativity (original ideas and compelling storytelling)."
+    }
+   ]
+  },
+  "html": "<p class=\"lede\">Crowdol began as Amazing Kisumu, a platform for changing how people viewed, understood and appreciated Kisumu. Most of what you could find about the city and its people was negative or stereotyped, and we set out to tell a fuller and fairer story.</p><p>That background still guides how we tell stories for our clients and partners. Our mandate has grown: today our work reaches across Kenya and beyond, in every sector connected to communication, positioning, marketing, public relations and reputation. <a href=\"/history/\">Read our history</a>.</p>\n<h2>Mission</h2><p>We help organisations decide what to say, to whom, and why: to communicate with clarity, build lasting relationships with their audiences, strengthen their reputations and achieve their business and institutional objectives through strategic marketing, communications and public relations.</p>\n<h2>Vision</h2><p>To become a leading African strategic communications and public relations consultancy, recognised for shaping narratives, building trusted brands and connecting organisations with the people who matter.</p>\n<h2>Values</h2><dl class=\"values\"><dt>Integrity</dt><dd>Honest communication and responsible representation.</dd><dt>Excellence</dt><dd>Professional standards and quality delivery.</dd><dt>Accountability</dt><dd>We measure and take responsibility for outcomes.</dd><dt>Creativity</dt><dd>Original ideas and compelling storytelling.</dd></dl>\n<h2>What we do</h2><p>Crowdol helps organisations answer five questions: what to communicate, who to communicate with, how to communicate it, which platforms and channels to use, and what results their communication should deliver. We do it through <a href=\"/services/\">six divisions</a>, each with a signature product.</p>\n{{clients}}\n{{contact-cta}}"
+ },
+ {
+  "slug": "history",
+  "title": "From Amazing Kisumu to Crowdol Ltd",
+  "template": "page",
+  "seo": {
+   "t": "Our History: From Amazing Kisumu to Crowdol Ltd",
+   "d": "How a storytelling platform for Kisumu, founded in 2011 and named Best County Blog at the 2019 BAKE Awards, became Crowdol Ltd, a communications consultancy.",
+   "k": "Crowdol history"
+  },
+  "ai": {
+   "summary": "Crowdol was founded in 2011 as Amazing Kisumu, a storytelling platform about Kisumu, its people and organisations. It won Best County Blog at the 2019 BAKE Awards, rebranded to Crowdol Ltd in 2022 to expand beyond the Lake Region, and reorganised in 2026 into six communication divisions.",
+   "faqs": [
+    {
+     "q": "When was Crowdol founded?",
+     "a": "In 2011, as Amazing Kisumu. It became Crowdol Ltd in 2022."
+    },
+    {
+     "q": "Why did Amazing Kisumu become Crowdol?",
+     "a": "To expand its services and reach beyond the Lake Region, from city storytelling to communication, PR and marketing for organisations across Kenya and beyond."
+    }
+   ]
+  },
+  "html": "<p class=\"lede\">Crowdol began with a simple but powerful conviction: Kisumu deserved better stories.</p><p>As Amazing Kisumu, we set out to change how people viewed, understood and appreciated our city and its people. The available narratives were limited: often negative, frequently stereotypical and rarely reflective of the vibrant, complex and ambitious community we knew.</p><p>We believed that if we could tell Kisumu's story differently, we could change how the world saw it. And if we could change how the world saw Kisumu, we could change what Kisumu believed about itself. That conviction became our foundation.</p>\n<h2>Milestones</h2><ol class=\"timeline\"><li><b>2011</b> <span>Founding.</span> Amazing Kisumu was formed to tell the stories of Kisumu, its people and its organisations.</li><li><b>2019</b> <span>Best County Blog in Kenya.</span> Voted the best county storytelling platform at the Bloggers Association of Kenya (BAKE) Awards.</li><li><b>2022</b> <span>Rebranded to Crowdol Ltd.</span> To expand our services and our reach beyond the Lake Region.</li><li><b>2026</b> <span>Professional rebranding.</span> Six divisions with signature products, to support organisations with communication, PR and related services.</li></ol>\n<h2>The evolution</h2><p>What began as a platform for one city grew into something larger. The principles that guided Amazing Kisumu, authentic storytelling, local insight, pride in place and a commitment to reshaping perception, now guide all of our work.</p><p>Our work extends across Kenya and beyond, but our purpose remains rooted where we started. We still believe in the power of stories to change how people see themselves and their world, and that every organisation, community and brand has a story worth telling, and worth telling well.</p>\n{{contact-cta}}"
+ },
+ {
+  "slug": "our-team",
+  "title": "Our team",
+  "template": "page",
+  "seo": {
+   "t": "Our Team: Strategic Communicators and Storytellers | Crowdol",
+   "d": "Meet Crowdol's team of strategic communicators, PR specialists, marketers and storytellers, who combine local insight with global standards.",
+   "k": "Crowdol team"
+  },
+  "ai": {
+   "summary": "Crowdol's team brings together expertise in strategic communications, public relations, marketing, digital media, development communications and events. The team works with three habits: strategic thinking, creative problem-solving and adaptive leadership."
+  },
+  "html": "<p class=\"lede\">Crowdol is a team of strategic communicators, creative thinkers and problem-solvers.</p><p>We bring together expertise in strategic communications, public relations, marketing, digital media, development communications and events. Our team combines local insight with global standards: we understand the communities we serve and deliver work that meets the highest professional benchmarks.</p>\n<h2>How we work</h2><dl class=\"values\"><dt>Strategic thinking</dt><dd>We help clients think clearly about what they want to achieve, who they need to reach and how they will measure success, whether we are writing a plan, producing content or answering an enquiry.</dd><dt>Creative problem-solving</dt><dd>Every challenge is different. Creativity for us means being inventive, adaptive and resourceful about how to reach audiences and solve problems.</dd><dt>Adaptive leadership</dt><dd>Priorities shift, media change and crises arrive unannounced. We lead projects, clients and colleagues calmly through change.</dd></dl>\n<h2>The people</h2>{{team}}\n{{contact-cta}}"
+ },
+ {
+  "slug": "services",
+  "title": "Services",
+  "template": "page",
+  "seo": {
+   "t": "Communications, PR and Marketing Services | Crowdol",
+   "d": "Six divisions, each with a signature product: strategy, PR and reputation, marketing and brand, content production, development communications and event campaigns.",
+   "k": "communications services Kenya"
+  },
+  "ai": {
+   "summary": "Crowdol's services are organised into six divisions: Strategic Communications Consultancy, Public Relations and Reputation Management, Marketing and Brand Development, Digital Media and Content Production, Development Communications and Advocacy, and Events, Campaigns and Experiential Marketing. Each has a signature product with defined deliverables.",
+   "faqs": [
+    {
+     "q": "What is a signature product?",
+     "a": "A defined engagement with clear deliverables, a timeline and outcomes, such as the Communications Blueprint, Reputation Shield or Brand360, rather than an open-ended service."
+    },
+    {
+     "q": "Can Crowdol deliver several services together?",
+     "a": "Yes. Strategy, PR, marketing, content, development communications and events are planned and delivered by one team, from one plan, so you deal with a single provider."
+    }
+   ]
+  },
+  "html": "<p class=\"lede\">Crowdol organises its work into six divisions, each with a signature product. These are defined engagements with clear deliverables, timelines and outcomes, planned and delivered by one team.</p>\n{{divisions}}\n<h2>Signature products</h2>{{products}}\n{{pulse-cta}}\n{{contact-cta}}"
+ },
+ {
+  "slug": "our-work",
+  "title": "Our work",
+  "template": "page",
+  "seo": {
+   "t": "Our Work: Communications, PR and Campaign Projects | Crowdol",
+   "d": "How Crowdol's work comes together for clients: communication strategies, reputation programmes, brands, films, donor reports and launch campaigns.",
+   "k": "Crowdol work"
+  },
+  "ai": {
+   "summary": "Crowdol's work covers communications strategies, reputation programmes, brand and marketing campaigns, documentaries and stories, donor communication and event and launch campaigns, for businesses, development organisations and institutions in Kenya and beyond."
+  },
+  "html": "<p class=\"lede\">We have continued to be innovators for our industry, with an entrepreneurial culture that is never satisfied with the status quo, for ourselves or for our clients.</p><p>Every project starts from what the organisation needs to achieve. Here is the kind of work each division delivers.</p>\n{{products}}\n<h2>Organisations we work with</h2>{{clients}}\n{{contact-cta}}"
+ },
+ {
+  "slug": "clients",
+  "title": "Clients",
+  "template": "page",
+  "seo": {
+   "t": "Our Clients | Crowdol",
+   "d": "Businesses, development partners and institutions that work with Crowdol on communication, PR, marketing and content.",
+   "k": "Crowdol clients"
+  },
+  "ai": {
+   "summary": "Crowdol works with businesses, development organisations, foundations and institutions, including GIZ, Mixa Nutrition, Mega Properties, Zuriama, Talanta Africa and WISEHUB Foundation."
+  },
+  "html": "<p class=\"lede\">We work with businesses, development partners, foundations and institutions that want their work to be understood by the people who matter.</p>\n{{clients}}\n{{testimonials}}\n{{contact-cta}}"
+ },
+ {
+  "slug": "contacts",
+  "title": "Contact us",
+  "template": "page",
+  "seo": {
+   "t": "Contact Crowdol | Kisumu, Kenya",
+   "d": "Talk to Crowdol about your communication: call or WhatsApp +254 118 257 778, email hello@crowdol.com or send us a message. Kisumu, Kenya.",
+   "k": "contact Crowdol"
+  },
+  "ai": {
+   "summary": "You can reach Crowdol by phone or WhatsApp on +254 118 257 778, by email at hello@crowdol.com, or through the contact form on this page. Crowdol is based in Kisumu, Kenya, and is open Monday to Saturday, 8:00 to 18:00."
+  },
+  "html": "<p class=\"lede\">Our people work alongside our clients every step of the way, caring more and telling it like it is, to anticipate and overcome the barriers to change.</p>\n<div class=\"contact-grid\"><dl class=\"contact\"><dt>Phone and WhatsApp</dt><dd><a href=\"tel:+254118257778\">+254 118 257 778</a></dd><dt>Email</dt><dd><a href=\"mailto:hello@crowdol.com\">hello@crowdol.com</a></dd><dt>Office</dt><dd>Kisumu, Kenya<br>Monday to Saturday, 8:00 to 18:00</dd><dt>Book a call</dt><dd><a href=\"https://cal.com/crowdol/30min\">A free 30-minute conversation</a></dd></dl>{{contact-form}}</div>"
+ },
+ {
+  "slug": "communications-health-check",
+  "title": "Crowdol Pulse: the free communications check",
+  "template": "page",
+  "seo": {
+   "t": "Free Communications Health Check: Crowdol Pulse",
+   "d": "Check your organisation's communication for free with Crowdol Pulse: about 20 minutes, nine areas scored, results straight away, with a workspace to act on them.",
+   "k": "communications health check"
+  },
+  "ai": {
+   "summary": "The Communications Health Check is now Crowdol Pulse, at pulse.crowdol.com. It is a free self-assessment of about 20 minutes that scores an organisation's communication across nine areas and shows the results straight away; a one-off payment unlocks the full results, a team workspace and quarterly planning.",
+   "faqs": [
+    {
+     "q": "Is the communications health check free?",
+     "a": "Yes. The check and its summary results are free. A one-off payment of KES 6,500 unlocks the full results, the workspace and quarterly planning, with no subscription."
+    },
+    {
+     "q": "How long does it take?",
+     "a": "About 20 minutes."
+    },
+    {
+     "q": "What does it measure?",
+     "a": "Nine areas: strategy, brand, digital, marketing, public relations, stakeholders, storytelling, risk and measurement, with a lens for businesses or for development organisations."
+    }
+   ]
+  },
+  "html": "<p class=\"lede\">The Communications Health Check is now <b>Crowdol Pulse</b>. It takes about 20 minutes, scores your organisation's communication across nine areas and shows your results straight away.</p><p class=\"actions\"><a class=\"btn\" href=\"https://pulse.crowdol.com\">Start the free check</a></p>\n<h2>What you get</h2><ul><li>A score for each of the nine areas, with the strongest and weakest named.</li><li>A lens for your kind of organisation: Growth Lens for businesses, Impact Lens for development organisations.</li><li>With the one-off unlock: the full results, a workspace for your team, quarterly planning and progress over time.</li></ul>\n<h2>Who it is for</h2><p>Any organisation that communicates often but without a clear plan, or wants a baseline before working with us. Many clients take the check first, then talk to us about the results.</p>\n{{contact-cta}}"
+ },
+ {
+  "slug": "thank-you-for-signing-up",
+  "title": "Thank you for signing up",
+  "template": "page",
+  "noindex": true,
+  "seo": {
+   "t": "Thank You for Signing Up | Crowdol",
+   "d": "Thank you for booking a free communications consultation with Crowdol. Here is what happens next and how to prepare.",
+   "k": ""
+  },
+  "source": "wp"
+ },
+ {
+  "slug": "webinar-series",
+  "title": "Crowdol Webinar Series",
+  "template": "page",
+  "seo": {
+   "t": "Crowdol Webinar Series: Free Communications Learning",
+   "d": "Free live webinars that help organisations strengthen strategic communications, PR, marketing and digital media. Episode 01 is on 19 January 2027: register now.",
+   "k": "communications webinar"
+  },
+  "ai": {
+   "summary": "The Crowdol Webinar Series is a free programme of live online sessions on strategic communications, PR, marketing and digital media. Episode 01, Closing the Communications Gap, runs on Google Meet on Tuesday 19 January 2027, 10:00 to 11:30am EAT, and registration is free on this page.",
+   "faqs": [
+    {
+     "q": "How much does the Crowdol webinar cost?",
+     "a": "It is free. Register on this page and we email you the Google Meet link."
+    },
+    {
+     "q": "When is Episode 01?",
+     "a": "Tuesday 19 January 2027, 10:00 to 11:30am East Africa Time (Nairobi), online on Google Meet."
+    },
+    {
+     "q": "Who should attend?",
+     "a": "Leaders, communication and marketing staff, programme managers and founders of businesses, NGOs, public institutions, schools and community organisations."
+    }
+   ]
+  },
+  "html": "<p class=\"lede\">Free online sessions that help businesses, institutions, development organisations and professionals strengthen their strategic communications, public relations, marketing and digital media.</p>\n<p>Each session gives practical knowledge, tools and expert perspectives that you can apply in your organisation straight away. The series rests on a belief that runs through all of Crowdol's work: effective communication begins with understanding, and organisations in a fast-changing communication environment need to keep learning.</p>\n<p class=\"actions\"><a class=\"btn\" href=\"#register\">Register for Episode 01</a> <a class=\"btn ghost-dark\" href=\"/webinar-series/episode.ics\">Add it to your calendar</a></p>\n<h2>Episode 01: Closing the Communications Gap</h2>\n<figure><img src=\"/wp-content/uploads/2026/12/1-scaled-e1796284820990.webp\" alt=\"Crowdol Webinar Series, Episode 01: Closing the Communications Gap\" width=\"2560\" height=\"1122\"></figure>\n<p>Many organisations invest in products, programmes, employees, infrastructure and operations, then leave communication to chance. The result is familiar: good work goes unnoticed, great products struggle to find customers, meaningful programmes fail to attract support, and opportunities are missed.</p>\n<p>Episode 01 looks at why good organisations struggle with visibility, recognition and influence, and how to close the gap.</p>\n<h3>What the session covers</h3>\n<ol class=\"steps\">\n<li>Why communication often fails: six common reasons the gap opens, and why activity is not the same as strategy.</li>\n<li>Doing the work and communicating its value: how to describe results and people, not only activities.</li>\n<li>Growth, funding and public trust: how communication shapes each of them.</li>\n<li>Closing the gap: starting with a plan, showing the work, preparing for a bad day and measuring what matters.</li>\n</ol>\n<p>You will also leave with six questions to ask your own team, so you can check where your organisation stands.</p>\n<h3>Who it is for</h3>\n<p>Leaders, communication and marketing staff, programme managers and founders in businesses, NGOs, public institutions, schools and community organisations who want their work to be seen, understood and supported.</p>\n{{request-form}}"
+ }
+]

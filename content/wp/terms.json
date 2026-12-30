@@ -1,0 +1,2707 @@
+[
+{
+"kind": "category",
+"slug": "artificial-intelligence",
+"name": "Artificial Intelligence"
+},
+{
+"kind": "category",
+"slug": "brand-development",
+"name": "Brand Development"
+},
+{
+"kind": "category",
+"slug": "business",
+"name": "Business"
+},
+{
+"kind": "category",
+"slug": "campaigns",
+"name": "Events & Campaigns"
+},
+{
+"kind": "category",
+"slug": "communications-strategy",
+"name": "Communications Strategy"
+},
+{
+"kind": "category",
+"slug": "content-production",
+"name": "Content Production"
+},
+{
+"kind": "category",
+"slug": "customer-experience",
+"name": "Customer Experience"
+},
+{
+"kind": "category",
+"slug": "development-communications",
+"name": "Development Communications"
+},
+{
+"kind": "category",
+"slug": "marketing",
+"name": "Marketing"
+},
+{
+"kind": "category",
+"slug": "public-relations",
+"name": "Public Relations & Reputation Management"
+},
+{
+"kind": "category",
+"slug": "seo",
+"name": "SEO"
+},
+{
+"kind": "category",
+"slug": "social-media",
+"name": "Social Media"
+},
+{
+"kind": "category",
+"slug": "technology",
+"name": "Technology"
+},
+{
+"kind": "category",
+"slug": "thought-leadership",
+"name": "Thought Leadership"
+},
+{
+"kind": "tag",
+"slug": "ads",
+"name": "Ads"
+},
+{
+"kind": "tag",
+"slug": "advertising",
+"name": "Advertising"
+},
+{
+"kind": "tag",
+"slug": "advertising-campaign",
+"name": "Advertising campaign"
+},
+{
+"kind": "tag",
+"slug": "advertising-campaigns",
+"name": "Advertising campaigns"
+},
+{
+"kind": "tag",
+"slug": "aeo",
+"name": "AEO"
+},
+{
+"kind": "tag",
+"slug": "africa",
+"name": "Africa"
+},
+{
+"kind": "tag",
+"slug": "ai",
+"name": "AI"
+},
+{
+"kind": "tag",
+"slug": "ai-technology",
+"name": "AI Technology"
+},
+{
+"kind": "tag",
+"slug": "ai-visibility",
+"name": "AI Visibility"
+},
+{
+"kind": "tag",
+"slug": "alexa",
+"name": "Alexa"
+},
+{
+"kind": "tag",
+"slug": "algorithm",
+"name": "Algorithm"
+},
+{
+"kind": "tag",
+"slug": "amazon-web-services-aws",
+"name": "Amazon Web Services (AWS)"
+},
+{
+"kind": "tag",
+"slug": "americanah",
+"name": "Americanah"
+},
+{
+"kind": "tag",
+"slug": "analytics",
+"name": "Analytics"
+},
+{
+"kind": "tag",
+"slug": "answer-engine-optimisation",
+"name": "Answer Engine Optimisation"
+},
+{
+"kind": "tag",
+"slug": "anthropic",
+"name": "ANTHROPIC"
+},
+{
+"kind": "tag",
+"slug": "apple",
+"name": "Apple"
+},
+{
+"kind": "tag",
+"slug": "apple-podcasts",
+"name": "Apple Podcasts"
+},
+{
+"kind": "tag",
+"slug": "applications-of-artificial-intelligence",
+"name": "Applications of artificial intelligence"
+},
+{
+"kind": "tag",
+"slug": "ar",
+"name": "AR"
+},
+{
+"kind": "tag",
+"slug": "artificial-intelligence",
+"name": "Artificial Intelligence, AI"
+},
+{
+"kind": "tag",
+"slug": "artificial-intelligence-ai-and-machine-learning",
+"name": "Artificial intelligence (AI) and machine learning"
+},
+{
+"kind": "tag",
+"slug": "artificial-intelligence-in-healthcare",
+"name": "Artificial intelligence in healthcare"
+},
+{
+"kind": "tag",
+"slug": "attitude-change",
+"name": "Attitude change"
+},
+{
+"kind": "tag",
+"slug": "audience-network",
+"name": "Audience Network"
+},
+{
+"kind": "tag",
+"slug": "audiences",
+"name": "Audiences"
+},
+{
+"kind": "tag",
+"slug": "augmented-reality",
+"name": "Augmented reality"
+},
+{
+"kind": "tag",
+"slug": "autobots",
+"name": "Autobots"
+},
+{
+"kind": "tag",
+"slug": "automation",
+"name": "Automation"
+},
+{
+"kind": "tag",
+"slug": "b2b",
+"name": "B2B"
+},
+{
+"kind": "tag",
+"slug": "b2c",
+"name": "B2C"
+},
+{
+"kind": "tag",
+"slug": "backlink",
+"name": "Backlink"
+},
+{
+"kind": "tag",
+"slug": "bank",
+"name": "Bank"
+},
+{
+"kind": "tag",
+"slug": "banner-ads",
+"name": "Banner ads"
+},
+{
+"kind": "tag",
+"slug": "bcc",
+"name": "BCC"
+},
+{
+"kind": "tag",
+"slug": "behavior-change",
+"name": "Behavior change"
+},
+{
+"kind": "tag",
+"slug": "behavioral-retargeting",
+"name": "Behavioral retargeting"
+},
+{
+"kind": "tag",
+"slug": "behaviour-change-communication",
+"name": "Behaviour Change Communication"
+},
+{
+"kind": "tag",
+"slug": "big-data",
+"name": "Big data"
+},
+{
+"kind": "tag",
+"slug": "bing",
+"name": "Bing"
+},
+{
+"kind": "tag",
+"slug": "black-panther",
+"name": "Black Panther"
+},
+{
+"kind": "tag",
+"slug": "blockchain",
+"name": "Blockchain"
+},
+{
+"kind": "tag",
+"slug": "blog-demographics",
+"name": "Blog Demographics"
+},
+{
+"kind": "tag",
+"slug": "blog-posts",
+"name": "blog posts"
+},
+{
+"kind": "tag",
+"slug": "bookings",
+"name": "Bookings"
+},
+{
+"kind": "tag",
+"slug": "boosted-posts",
+"name": "Boosted posts"
+},
+{
+"kind": "tag",
+"slug": "brand",
+"name": "Brand"
+},
+{
+"kind": "tag",
+"slug": "brand-ambassador",
+"name": "Brand ambassador"
+},
+{
+"kind": "tag",
+"slug": "brand-awareness",
+"name": "Brand awareness"
+},
+{
+"kind": "tag",
+"slug": "brand-loyalty",
+"name": "Brand loyalty"
+},
+{
+"kind": "tag",
+"slug": "brand-management",
+"name": "Brand management"
+},
+{
+"kind": "tag",
+"slug": "branded-content-series",
+"name": "Branded Content Series"
+},
+{
+"kind": "tag",
+"slug": "building-public-trust-through-communication",
+"name": "Building public trust through communication"
+},
+{
+"kind": "tag",
+"slug": "business",
+"name": "Business"
+},
+{
+"kind": "tag",
+"slug": "business-marketing",
+"name": "Business marketing"
+},
+{
+"kind": "tag",
+"slug": "business-process",
+"name": "Business process"
+},
+{
+"kind": "tag",
+"slug": "business-to-business",
+"name": "Business-to-business"
+},
+{
+"kind": "tag",
+"slug": "case-studies",
+"name": "case studies"
+},
+{
+"kind": "tag",
+"slug": "celebrity-endorsements",
+"name": "Celebrity Endorsements"
+},
+{
+"kind": "tag",
+"slug": "characterization",
+"name": "Characterization"
+},
+{
+"kind": "tag",
+"slug": "chat-generative-pre-trained-transformer",
+"name": "Chat Generative Pre-trained Transformer"
+},
+{
+"kind": "tag",
+"slug": "chat-room",
+"name": "Chat room"
+},
+{
+"kind": "tag",
+"slug": "chatbot",
+"name": "Chatbot"
+},
+{
+"kind": "tag",
+"slug": "chatbots-and-messaging-apps",
+"name": "Chatbots and messaging apps"
+},
+{
+"kind": "tag",
+"slug": "chatgpt",
+"name": "ChatGPT"
+},
+{
+"kind": "tag",
+"slug": "chimamanda-ngozi-adichie",
+"name": "Chimamanda Ngozi Adichie"
+},
+{
+"kind": "tag",
+"slug": "chinua-achebe",
+"name": "Chinua Achebe"
+},
+{
+"kind": "tag",
+"slug": "claude",
+"name": "Claude"
+},
+{
+"kind": "tag",
+"slug": "click-through-rate",
+"name": "Click-through rate"
+},
+{
+"kind": "tag",
+"slug": "closing-the-communications-gap",
+"name": "Closing the communications gap"
+},
+{
+"kind": "tag",
+"slug": "cloud-computing",
+"name": "Cloud computing"
+},
+{
+"kind": "tag",
+"slug": "cloud-infrastructure",
+"name": "Cloud infrastructure"
+},
+{
+"kind": "tag",
+"slug": "cloud-storage",
+"name": "Cloud storage"
+},
+{
+"kind": "tag",
+"slug": "collaborative-projects",
+"name": "Collaborative projects"
+},
+{
+"kind": "tag",
+"slug": "collective-intelligence",
+"name": "Collective intelligence"
+},
+{
+"kind": "tag",
+"slug": "collective-wisdom",
+"name": "Collective wisdom"
+},
+{
+"kind": "tag",
+"slug": "communication",
+"name": "Communication"
+},
+{
+"kind": "tag",
+"slug": "communication-design",
+"name": "Communication design"
+},
+{
+"kind": "tag",
+"slug": "communication-habits-for-2027",
+"name": "Communication habits for 2027"
+},
+{
+"kind": "tag",
+"slug": "communication-studies",
+"name": "Communication studies"
+},
+{
+"kind": "tag",
+"slug": "communications-audit",
+"name": "communications audit"
+},
+{
+"kind": "tag",
+"slug": "communications-blueprint",
+"name": "Communications Blueprint"
+},
+{
+"kind": "tag",
+"slug": "communications-brief",
+"name": "communications brief"
+},
+{
+"kind": "tag",
+"slug": "communications-gap-in-kenyan-organisations",
+"name": "Communications gap in Kenyan organisations"
+},
+{
+"kind": "tag",
+"slug": "communications-planning-for-kenyan-organisations",
+"name": "Communications planning for Kenyan organisations"
+},
+{
+"kind": "tag",
+"slug": "communications-planning-for-small-organisations",
+"name": "Communications planning for small organisations"
+},
+{
+"kind": "tag",
+"slug": "communications-planning-for-the-2027-kenya-election-year",
+"name": "Communications planning for the 2027 Kenya election year"
+},
+{
+"kind": "tag",
+"slug": "communications-self-assessment-for-organisations",
+"name": "Communications self-assessment for organisations"
+},
+{
+"kind": "tag",
+"slug": "communications-strategy",
+"name": "Communications Strategy"
+},
+{
+"kind": "tag",
+"slug": "communications-strategy-for-ngos",
+"name": "Communications strategy for NGOs"
+},
+{
+"kind": "tag",
+"slug": "communications-team",
+"name": "communications team"
+},
+{
+"kind": "tag",
+"slug": "community-radio",
+"name": "Community radio"
+},
+{
+"kind": "tag",
+"slug": "community-sharing",
+"name": "Community sharing"
+},
+{
+"kind": "tag",
+"slug": "competitor-analysis",
+"name": "competitor analysis"
+},
+{
+"kind": "tag",
+"slug": "computational-neuroscience",
+"name": "Computational neuroscience"
+},
+{
+"kind": "tag",
+"slug": "computer-security",
+"name": "Computer security"
+},
+{
+"kind": "tag",
+"slug": "computing",
+"name": "Computing"
+},
+{
+"kind": "tag",
+"slug": "content",
+"name": "Content"
+},
+{
+"kind": "tag",
+"slug": "content-creation",
+"name": "Content creation"
+},
+{
+"kind": "tag",
+"slug": "content-curation",
+"name": "Content curation"
+},
+{
+"kind": "tag",
+"slug": "content-marketing",
+"name": "Content marketing"
+},
+{
+"kind": "tag",
+"slug": "content-optimization",
+"name": "Content optimization"
+},
+{
+"kind": "tag",
+"slug": "conversion",
+"name": "Conversion"
+},
+{
+"kind": "tag",
+"slug": "conversion-marketing",
+"name": "Conversion marketing"
+},
+{
+"kind": "tag",
+"slug": "conversion-metrics",
+"name": "Conversion metrics"
+},
+{
+"kind": "tag",
+"slug": "conversion-rate-optimization",
+"name": "Conversion rate optimization"
+},
+{
+"kind": "tag",
+"slug": "corporate-communication",
+"name": "Corporate communication"
+},
+{
+"kind": "tag",
+"slug": "corporate-identity",
+"name": "Corporate identity"
+},
+{
+"kind": "tag",
+"slug": "corporate-social-responsibility",
+"name": "Corporate Social Responsibility"
+},
+{
+"kind": "tag",
+"slug": "creativity",
+"name": "Creativity"
+},
+{
+"kind": "tag",
+"slug": "creators",
+"name": "Creators"
+},
+{
+"kind": "tag",
+"slug": "crisis",
+"name": "Crisis"
+},
+{
+"kind": "tag",
+"slug": "crisis-communication",
+"name": "Crisis communication"
+},
+{
+"kind": "tag",
+"slug": "crisis-communication-preparedness",
+"name": "Crisis communication preparedness"
+},
+{
+"kind": "tag",
+"slug": "crisis-management",
+"name": "Crisis management"
+},
+{
+"kind": "tag",
+"slug": "crm",
+"name": "CRM"
+},
+{
+"kind": "tag",
+"slug": "crowd",
+"name": "Crowd"
+},
+{
+"kind": "tag",
+"slug": "crowd-analysis",
+"name": "Crowd analysis"
+},
+{
+"kind": "tag",
+"slug": "crowd-simulation",
+"name": "Crowd simulation"
+},
+{
+"kind": "tag",
+"slug": "crowdsourcing",
+"name": "Crowdsourcing"
+},
+{
+"kind": "tag",
+"slug": "cryptocurrency",
+"name": "Cryptocurrency"
+},
+{
+"kind": "tag",
+"slug": "csat",
+"name": "CSAT"
+},
+{
+"kind": "tag",
+"slug": "csr",
+"name": "CSR"
+},
+{
+"kind": "tag",
+"slug": "culture-of-africa",
+"name": "Culture of Africa"
+},
+{
+"kind": "tag",
+"slug": "customer-engagement",
+"name": "Customer engagement"
+},
+{
+"kind": "tag",
+"slug": "customer-experience",
+"name": "Customer experience"
+},
+{
+"kind": "tag",
+"slug": "customer-relationship-management",
+"name": "Customer relationship management"
+},
+{
+"kind": "tag",
+"slug": "customer-satisfaction",
+"name": "Customer satisfaction"
+},
+{
+"kind": "tag",
+"slug": "customer-satisfaction-score",
+"name": "Customer Satisfaction Score"
+},
+{
+"kind": "tag",
+"slug": "customer-service",
+"name": "Customer service"
+},
+{
+"kind": "tag",
+"slug": "customers",
+"name": "Customers"
+},
+{
+"kind": "tag",
+"slug": "cx",
+"name": "CX"
+},
+{
+"kind": "tag",
+"slug": "cyber-attacks",
+"name": "cyber-attacks"
+},
+{
+"kind": "tag",
+"slug": "cybernetics",
+"name": "Cybernetics"
+},
+{
+"kind": "tag",
+"slug": "dangote-group",
+"name": "Dangote Group"
+},
+{
+"kind": "tag",
+"slug": "data-driven-marketing",
+"name": "Data driven marketing"
+},
+{
+"kind": "tag",
+"slug": "decentralization",
+"name": "Decentralization"
+},
+{
+"kind": "tag",
+"slug": "decepticon",
+"name": "Decepticon"
+},
+{
+"kind": "tag",
+"slug": "development-communication",
+"name": "Development communication"
+},
+{
+"kind": "tag",
+"slug": "development-communication-policy-science",
+"name": "Development communication policy science"
+},
+{
+"kind": "tag",
+"slug": "digital-advertising-growth-in-kenya-2026",
+"name": "Digital advertising growth in Kenya 2026"
+},
+{
+"kind": "tag",
+"slug": "digital-divide",
+"name": "Digital divide"
+},
+{
+"kind": "tag",
+"slug": "digital-financial-services",
+"name": "digital financial services"
+},
+{
+"kind": "tag",
+"slug": "digital-for-non-profits",
+"name": "Digital for Non-profits"
+},
+{
+"kind": "tag",
+"slug": "digital-for-nonprofits",
+"name": "Digital for Nonprofits"
+},
+{
+"kind": "tag",
+"slug": "digital-jobs",
+"name": "Digital jobs"
+},
+{
+"kind": "tag",
+"slug": "digital-marketing",
+"name": "Digital marketing"
+},
+{
+"kind": "tag",
+"slug": "digital-marketing-goals",
+"name": "Digital marketing goals"
+},
+{
+"kind": "tag",
+"slug": "digital-marketing-strategy",
+"name": "Digital marketing strategy"
+},
+{
+"kind": "tag",
+"slug": "digital-media",
+"name": "Digital media"
+},
+{
+"kind": "tag",
+"slug": "digital-platforms",
+"name": "digital platforms"
+},
+{
+"kind": "tag",
+"slug": "digital-skills",
+"name": "Digital skills"
+},
+{
+"kind": "tag",
+"slug": "digital-technology",
+"name": "Digital technology"
+},
+{
+"kind": "tag",
+"slug": "digital-transactions",
+"name": "digital transactions"
+},
+{
+"kind": "tag",
+"slug": "digital-transformation",
+"name": "Digital transformation"
+},
+{
+"kind": "tag",
+"slug": "digitization",
+"name": "Digitization"
+},
+{
+"kind": "tag",
+"slug": "direct-marketing",
+"name": "Direct marketing"
+},
+{
+"kind": "tag",
+"slug": "dropbox",
+"name": "Dropbox"
+},
+{
+"kind": "tag",
+"slug": "e-commerce",
+"name": "E-commerce"
+},
+{
+"kind": "tag",
+"slug": "earned-media",
+"name": "Earned media"
+},
+{
+"kind": "tag",
+"slug": "ebay",
+"name": "eBay"
+},
+{
+"kind": "tag",
+"slug": "ebooks",
+"name": "ebooks"
+},
+{
+"kind": "tag",
+"slug": "eco-friendly",
+"name": "Eco-friendly"
+},
+{
+"kind": "tag",
+"slug": "educational-technology",
+"name": "Educational technology"
+},
+{
+"kind": "tag",
+"slug": "electronic-business",
+"name": "Electronic business"
+},
+{
+"kind": "tag",
+"slug": "electronic-mailing-list",
+"name": "Electronic mailing list"
+},
+{
+"kind": "tag",
+"slug": "elon-musk",
+"name": "Elon Musk"
+},
+{
+"kind": "tag",
+"slug": "email",
+"name": "Email"
+},
+{
+"kind": "tag",
+"slug": "email-lists",
+"name": "Email lists"
+},
+{
+"kind": "tag",
+"slug": "email-marketing",
+"name": "Email marketing"
+},
+{
+"kind": "tag",
+"slug": "email-newsletters",
+"name": "Email newsletters"
+},
+{
+"kind": "tag",
+"slug": "emergency-management",
+"name": "Emergency management"
+},
+{
+"kind": "tag",
+"slug": "emotional-marketing",
+"name": "Emotional marketing"
+},
+{
+"kind": "tag",
+"slug": "engagement",
+"name": "engagement"
+},
+{
+"kind": "tag",
+"slug": "engagement-marketing",
+"name": "Engagement marketing"
+},
+{
+"kind": "tag",
+"slug": "episode-sponsorship",
+"name": "Episode Sponsorship"
+},
+{
+"kind": "tag",
+"slug": "episodes",
+"name": "Episodes"
+},
+{
+"kind": "tag",
+"slug": "equity-bank",
+"name": "equity bank"
+},
+{
+"kind": "tag",
+"slug": "equity-group",
+"name": "equity group"
+},
+{
+"kind": "tag",
+"slug": "esg",
+"name": "ESG"
+},
+{
+"kind": "tag",
+"slug": "ethics",
+"name": "Ethics"
+},
+{
+"kind": "tag",
+"slug": "events",
+"name": "Events"
+},
+{
+"kind": "tag",
+"slug": "facebook",
+"name": "Facebook"
+},
+{
+"kind": "tag",
+"slug": "facebook-ad-manager",
+"name": "Facebook Ad Manager"
+},
+{
+"kind": "tag",
+"slug": "facebook-insights",
+"name": "Facebook Insights"
+},
+{
+"kind": "tag",
+"slug": "facebook-like-button",
+"name": "Facebook like button"
+},
+{
+"kind": "tag",
+"slug": "facebook-messenger",
+"name": "Facebook Messenger"
+},
+{
+"kind": "tag",
+"slug": "fiction",
+"name": "Fiction"
+},
+{
+"kind": "tag",
+"slug": "finance",
+"name": "Finance"
+},
+{
+"kind": "tag",
+"slug": "financial-services",
+"name": "Financial services"
+},
+{
+"kind": "tag",
+"slug": "fitbit",
+"name": "Fitbit"
+},
+{
+"kind": "tag",
+"slug": "free-communications-health-check-kenya",
+"name": "Free communications health check Kenya"
+},
+{
+"kind": "tag",
+"slug": "free-social-media-audit-template",
+"name": "free social media audit template"
+},
+{
+"kind": "tag",
+"slug": "fulfillment",
+"name": "Fulfillment"
+},
+{
+"kind": "tag",
+"slug": "future",
+"name": "Future"
+},
+{
+"kind": "tag",
+"slug": "generative-engine-optimisation",
+"name": "Generative engine optimisation"
+},
+{
+"kind": "tag",
+"slug": "geo",
+"name": "GEO"
+},
+{
+"kind": "tag",
+"slug": "githii-mburu",
+"name": "Githii Mburu"
+},
+{
+"kind": "tag",
+"slug": "google",
+"name": "Google"
+},
+{
+"kind": "tag",
+"slug": "google-ads",
+"name": "Google Ads"
+},
+{
+"kind": "tag",
+"slug": "google-analytics",
+"name": "Google Analytics"
+},
+{
+"kind": "tag",
+"slug": "google-cloud-platform-gcp",
+"name": "Google Cloud Platform (GCP)"
+},
+{
+"kind": "tag",
+"slug": "google-data-studio",
+"name": "Google Data Studio"
+},
+{
+"kind": "tag",
+"slug": "google-search",
+"name": "Google Search"
+},
+{
+"kind": "tag",
+"slug": "gpt-4",
+"name": "GPT-4"
+},
+{
+"kind": "tag",
+"slug": "grace-wandera",
+"name": "Grace Wandera"
+},
+{
+"kind": "tag",
+"slug": "green",
+"name": "Green"
+},
+{
+"kind": "tag",
+"slug": "greenwashing",
+"name": "Greenwashing"
+},
+{
+"kind": "tag",
+"slug": "guest-collaborations",
+"name": "Guest collaborations"
+},
+{
+"kind": "tag",
+"slug": "hashtag",
+"name": "Hashtag"
+},
+{
+"kind": "tag",
+"slug": "health",
+"name": "Health"
+},
+{
+"kind": "tag",
+"slug": "health-communication",
+"name": "Health communication"
+},
+{
+"kind": "tag",
+"slug": "host-read-advertising",
+"name": "Host-Read Advertising"
+},
+{
+"kind": "tag",
+"slug": "how-ai-search-changed-marketing-in-2026",
+"name": "How AI search changed marketing in 2026"
+},
+{
+"kind": "tag",
+"slug": "how-to-build-trust-through-communication",
+"name": "How to build trust through communication"
+},
+{
+"kind": "tag",
+"slug": "how-to-communicate-organisational-impact",
+"name": "How to communicate organisational impact"
+},
+{
+"kind": "tag",
+"slug": "how-to-communicate-value-to-customers",
+"name": "How to communicate value to customers"
+},
+{
+"kind": "tag",
+"slug": "how-to-get-your-brand-cited-by-chatgpt-and-ai-search",
+"name": "How to get your brand cited by ChatGPT and AI search"
+},
+{
+"kind": "tag",
+"slug": "how-to-improve-organisational-communication-in-2027",
+"name": "How to improve organisational communication in 2027"
+},
+{
+"kind": "tag",
+"slug": "how-to-improve-organisational-visibility",
+"name": "How to improve organisational visibility"
+},
+{
+"kind": "tag",
+"slug": "how-to-know-your-story-in-one-sentence",
+"name": "How to know your story in one sentence"
+},
+{
+"kind": "tag",
+"slug": "how-to-meet-audiences-where-they-are",
+"name": "How to meet audiences where they are"
+},
+{
+"kind": "tag",
+"slug": "how-to-prepare-for-a-communications-crisis",
+"name": "How to prepare for a communications crisis"
+},
+{
+"kind": "tag",
+"slug": "hubspot",
+"name": "Hubspot"
+},
+{
+"kind": "tag",
+"slug": "human-activities",
+"name": "Human activities"
+},
+{
+"kind": "tag",
+"slug": "hypertext",
+"name": "Hypertext"
+},
+{
+"kind": "tag",
+"slug": "igtv",
+"name": "IGTV"
+},
+{
+"kind": "tag",
+"slug": "impressions",
+"name": "Impressions"
+},
+{
+"kind": "tag",
+"slug": "inbound-marketing",
+"name": "Inbound marketing"
+},
+{
+"kind": "tag",
+"slug": "incident-management",
+"name": "Incident management"
+},
+{
+"kind": "tag",
+"slug": "industrial-marketing",
+"name": "Industrial marketing"
+},
+{
+"kind": "tag",
+"slug": "influencer",
+"name": "influencer"
+},
+{
+"kind": "tag",
+"slug": "influencer-marketing",
+"name": "Influencer Marketing"
+},
+{
+"kind": "tag",
+"slug": "influencer-marketing-strategy",
+"name": "Influencer Marketing Strategy"
+},
+{
+"kind": "tag",
+"slug": "influencer-relations",
+"name": "Influencer Relations"
+},
+{
+"kind": "tag",
+"slug": "influencers",
+"name": "Influencers"
+},
+{
+"kind": "tag",
+"slug": "infographics",
+"name": "infographics"
+},
+{
+"kind": "tag",
+"slug": "information-and-communications-technology",
+"name": "Information and communications technology"
+},
+{
+"kind": "tag",
+"slug": "instagram",
+"name": "Instagram"
+},
+{
+"kind": "tag",
+"slug": "instagram-insights",
+"name": "Instagram Insights"
+},
+{
+"kind": "tag",
+"slug": "instagram-threads",
+"name": "Instagram Threads"
+},
+{
+"kind": "tag",
+"slug": "instant-messaging",
+"name": "Instant messaging"
+},
+{
+"kind": "tag",
+"slug": "interactive-content",
+"name": "Interactive content"
+},
+{
+"kind": "tag",
+"slug": "interactive-content-marketing",
+"name": "Interactive content marketing"
+},
+{
+"kind": "tag",
+"slug": "interactive-customer-service",
+"name": "Interactive customer service"
+},
+{
+"kind": "tag",
+"slug": "interactive-e-commerce-experiences",
+"name": "Interactive e-commerce experiences"
+},
+{
+"kind": "tag",
+"slug": "interactive-landing-pages",
+"name": "Interactive landing pages"
+},
+{
+"kind": "tag",
+"slug": "interactive-live-streaming",
+"name": "Interactive live streaming"
+},
+{
+"kind": "tag",
+"slug": "interactive-storytelling",
+"name": "Interactive storytelling"
+},
+{
+"kind": "tag",
+"slug": "interactive-video",
+"name": "Interactive video"
+},
+{
+"kind": "tag",
+"slug": "interactive-webinars",
+"name": "Interactive webinars"
+},
+{
+"kind": "tag",
+"slug": "internal-communications",
+"name": "Internal communications"
+},
+{
+"kind": "tag",
+"slug": "internet-bot",
+"name": "Internet bot"
+},
+{
+"kind": "tag",
+"slug": "internet-celebrity",
+"name": "Internet celebrity"
+},
+{
+"kind": "tag",
+"slug": "internet-culture",
+"name": "Internet culture"
+},
+{
+"kind": "tag",
+"slug": "internet-of-things",
+"name": "Internet of Things"
+},
+{
+"kind": "tag",
+"slug": "internet-privacy",
+"name": "Internet privacy"
+},
+{
+"kind": "tag",
+"slug": "internet-search-engines",
+"name": "Internet search engines"
+},
+{
+"kind": "tag",
+"slug": "iot",
+"name": "IoT"
+},
+{
+"kind": "tag",
+"slug": "james-mwangi",
+"name": "James Mwangi"
+},
+{
+"kind": "tag",
+"slug": "kenya-media-landscape-and-regulation-2026",
+"name": "Kenya media landscape and regulation 2026"
+},
+{
+"kind": "tag",
+"slug": "kenya-revenue-authority",
+"name": "Kenya Revenue Authority"
+},
+{
+"kind": "tag",
+"slug": "kenyans-on-twitter",
+"name": "Kenyans on Twitter"
+},
+{
+"kind": "tag",
+"slug": "kenyans-online",
+"name": "Kenyans Online"
+},
+{
+"kind": "tag",
+"slug": "keyword-research",
+"name": "Keyword research"
+},
+{
+"kind": "tag",
+"slug": "kot",
+"name": "KOT"
+},
+{
+"kind": "tag",
+"slug": "kra",
+"name": "KRA"
+},
+{
+"kind": "tag",
+"slug": "landing-pages",
+"name": "Landing pages"
+},
+{
+"kind": "tag",
+"slug": "leads",
+"name": "Leads"
+},
+{
+"kind": "tag",
+"slug": "like-button",
+"name": "Like button"
+},
+{
+"kind": "tag",
+"slug": "linkedin",
+"name": "LinkedIn"
+},
+{
+"kind": "tag",
+"slug": "live-podcast-events",
+"name": "Live Podcast Events"
+},
+{
+"kind": "tag",
+"slug": "logistics",
+"name": "Logistics"
+},
+{
+"kind": "tag",
+"slug": "lookalike-audience",
+"name": "Lookalike audience"
+},
+{
+"kind": "tag",
+"slug": "loyalty-programs",
+"name": "Loyalty programs"
+},
+{
+"kind": "tag",
+"slug": "m-pesa",
+"name": "M-Pesa"
+},
+{
+"kind": "tag",
+"slug": "machine-learning",
+"name": "Machine learning"
+},
+{
+"kind": "tag",
+"slug": "mark-zuckerberg",
+"name": "Mark Zuckerberg"
+},
+{
+"kind": "tag",
+"slug": "market-research",
+"name": "Market research"
+},
+{
+"kind": "tag",
+"slug": "market-segmentation",
+"name": "Market segmentation"
+},
+{
+"kind": "tag",
+"slug": "marketers",
+"name": "Marketers"
+},
+{
+"kind": "tag",
+"slug": "marketing",
+"name": "Marketing"
+},
+{
+"kind": "tag",
+"slug": "marketing-automation",
+"name": "Marketing automation"
+},
+{
+"kind": "tag",
+"slug": "marketing-communications",
+"name": "Marketing communications"
+},
+{
+"kind": "tag",
+"slug": "marketing-plan",
+"name": "Marketing plan"
+},
+{
+"kind": "tag",
+"slug": "marketing-research",
+"name": "Marketing research"
+},
+{
+"kind": "tag",
+"slug": "marketing-strategy",
+"name": "Marketing strategy"
+},
+{
+"kind": "tag",
+"slug": "marketing-technology",
+"name": "marketing technology"
+},
+{
+"kind": "tag",
+"slug": "marketing-tips-for-ngos-and-small-businesses-in-kenya",
+"name": "Marketing tips for NGOs and small businesses in Kenya"
+},
+{
+"kind": "tag",
+"slug": "martech",
+"name": "MarTech"
+},
+{
+"kind": "tag",
+"slug": "measuring-communication-effectiveness",
+"name": "Measuring communication effectiveness"
+},
+{
+"kind": "tag",
+"slug": "measuring-trust-and-enquiries-instead-of-likes",
+"name": "Measuring trust and enquiries instead of likes"
+},
+{
+"kind": "tag",
+"slug": "media",
+"name": "Media"
+},
+{
+"kind": "tag",
+"slug": "media-council-of-kenya",
+"name": "Media Council of Kenya"
+},
+{
+"kind": "tag",
+"slug": "media-coverage",
+"name": "Media coverage"
+},
+{
+"kind": "tag",
+"slug": "media-monitoring",
+"name": "Media monitoring"
+},
+{
+"kind": "tag",
+"slug": "media-outreach",
+"name": "Media outreach"
+},
+{
+"kind": "tag",
+"slug": "media-relations",
+"name": "Media relations"
+},
+{
+"kind": "tag",
+"slug": "messaging-apps",
+"name": "Messaging apps"
+},
+{
+"kind": "tag",
+"slug": "messenger",
+"name": "Messenger"
+},
+{
+"kind": "tag",
+"slug": "meta",
+"name": "META"
+},
+{
+"kind": "tag",
+"slug": "micro-influencers",
+"name": "Micro Influencers"
+},
+{
+"kind": "tag",
+"slug": "micro-moments",
+"name": "Micro-moments"
+},
+{
+"kind": "tag",
+"slug": "microsoft-azure",
+"name": "Microsoft Azure"
+},
+{
+"kind": "tag",
+"slug": "millennials",
+"name": "Millennials"
+},
+{
+"kind": "tag",
+"slug": "ml",
+"name": "ML"
+},
+{
+"kind": "tag",
+"slug": "mobile-advertising",
+"name": "Mobile advertising"
+},
+{
+"kind": "tag",
+"slug": "mobile-applications",
+"name": "Mobile applications"
+},
+{
+"kind": "tag",
+"slug": "mobile-banking",
+"name": "Mobile banking"
+},
+{
+"kind": "tag",
+"slug": "mobile-commerce",
+"name": "Mobile commerce"
+},
+{
+"kind": "tag",
+"slug": "mobile-content",
+"name": "Mobile content"
+},
+{
+"kind": "tag",
+"slug": "mobile-marketing",
+"name": "Mobile marketing"
+},
+{
+"kind": "tag",
+"slug": "mobile-phone",
+"name": "Mobile phone"
+},
+{
+"kind": "tag",
+"slug": "mobile-telecommunications",
+"name": "Mobile telecommunications"
+},
+{
+"kind": "tag",
+"slug": "money",
+"name": "Money"
+},
+{
+"kind": "tag",
+"slug": "moto-mike",
+"name": "Moto Mike"
+},
+{
+"kind": "tag",
+"slug": "moz",
+"name": "Moz"
+},
+{
+"kind": "tag",
+"slug": "mr",
+"name": "MR"
+},
+{
+"kind": "tag",
+"slug": "my-octopus-teacher",
+"name": "My Octopus Teacher"
+},
+{
+"kind": "tag",
+"slug": "nairobi-half-life",
+"name": "Nairobi Half Life"
+},
+{
+"kind": "tag",
+"slug": "nano-influencers",
+"name": "Nano influencers"
+},
+{
+"kind": "tag",
+"slug": "narrative",
+"name": "Narrative"
+},
+{
+"kind": "tag",
+"slug": "nation-media-group",
+"name": "Nation Media Group"
+},
+{
+"kind": "tag",
+"slug": "natural-language-processing",
+"name": "Natural language processing"
+},
+{
+"kind": "tag",
+"slug": "net-promoter-score",
+"name": "Net Promoter Score"
+},
+{
+"kind": "tag",
+"slug": "netflix",
+"name": "Netflix"
+},
+{
+"kind": "tag",
+"slug": "new-media",
+"name": "New media"
+},
+{
+"kind": "tag",
+"slug": "new-year-communication-priorities-for-organisations",
+"name": "New Year communication priorities for organisations"
+},
+{
+"kind": "tag",
+"slug": "newsletter-announcements",
+"name": "Newsletter announcements"
+},
+{
+"kind": "tag",
+"slug": "newsletters",
+"name": "newsletters"
+},
+{
+"kind": "tag",
+"slug": "niche-social-media-platforms",
+"name": "Niche social media platforms"
+},
+{
+"kind": "tag",
+"slug": "nlp",
+"name": "NLP"
+},
+{
+"kind": "tag",
+"slug": "non-profit-technology",
+"name": "Non-profit technology"
+},
+{
+"kind": "tag",
+"slug": "nonprofit-organization",
+"name": "Nonprofit organization"
+},
+{
+"kind": "tag",
+"slug": "nps",
+"name": "NPS"
+},
+{
+"kind": "tag",
+"slug": "omnichannel",
+"name": "Omnichannel"
+},
+{
+"kind": "tag",
+"slug": "online-advertising",
+"name": "Online advertising"
+},
+{
+"kind": "tag",
+"slug": "online-advertising-strategy",
+"name": "online advertising strategy"
+},
+{
+"kind": "tag",
+"slug": "online-business",
+"name": "Online Business"
+},
+{
+"kind": "tag",
+"slug": "online-chat",
+"name": "Online chat"
+},
+{
+"kind": "tag",
+"slug": "online-presence",
+"name": "online presence"
+},
+{
+"kind": "tag",
+"slug": "open-rate",
+"name": "Open rate"
+},
+{
+"kind": "tag",
+"slug": "openai",
+"name": "OpenAI"
+},
+{
+"kind": "tag",
+"slug": "opt-in-email",
+"name": "Opt-in email"
+},
+{
+"kind": "tag",
+"slug": "optimus",
+"name": "Optimus"
+},
+{
+"kind": "tag",
+"slug": "optimus-prime",
+"name": "Optimus Prime"
+},
+{
+"kind": "tag",
+"slug": "oral-literature",
+"name": "Oral literature"
+},
+{
+"kind": "tag",
+"slug": "organic-posts",
+"name": "Organic posts"
+},
+{
+"kind": "tag",
+"slug": "outline-of-marketing",
+"name": "Outline of marketing"
+},
+{
+"kind": "tag",
+"slug": "pagerank",
+"name": "PageRank"
+},
+{
+"kind": "tag",
+"slug": "paid-advertising",
+"name": "Paid advertising"
+},
+{
+"kind": "tag",
+"slug": "paid-posts",
+"name": "Paid posts"
+},
+{
+"kind": "tag",
+"slug": "payment-systems",
+"name": "Payment systems"
+},
+{
+"kind": "tag",
+"slug": "performing-arts",
+"name": "Performing arts"
+},
+{
+"kind": "tag",
+"slug": "persona",
+"name": "Persona"
+},
+{
+"kind": "tag",
+"slug": "personal-information",
+"name": "Personal information"
+},
+{
+"kind": "tag",
+"slug": "personalization",
+"name": "Personalization"
+},
+{
+"kind": "tag",
+"slug": "personalized-email-marketing",
+"name": "Personalized email marketing"
+},
+{
+"kind": "tag",
+"slug": "personalized-marketing",
+"name": "Personalized marketing"
+},
+{
+"kind": "tag",
+"slug": "peter-kimani",
+"name": "Peter Kimani"
+},
+{
+"kind": "tag",
+"slug": "photo-sharing",
+"name": "Photo sharing"
+},
+{
+"kind": "tag",
+"slug": "pinterest",
+"name": "Pinterest"
+},
+{
+"kind": "tag",
+"slug": "planning",
+"name": "Planning"
+},
+{
+"kind": "tag",
+"slug": "platforms",
+"name": "Platforms"
+},
+{
+"kind": "tag",
+"slug": "podcasting-for-brands",
+"name": "Podcasting for Brands"
+},
+{
+"kind": "tag",
+"slug": "podcasting-in-kenya",
+"name": "Podcasting in Kenya"
+},
+{
+"kind": "tag",
+"slug": "podcasts",
+"name": "podcasts"
+},
+{
+"kind": "tag",
+"slug": "positioning",
+"name": "Positioning"
+},
+{
+"kind": "tag",
+"slug": "pr-and-communications-trends-to-watch-in-2027",
+"name": "PR and communications trends to watch in 2027"
+},
+{
+"kind": "tag",
+"slug": "predictive-analytics",
+"name": "Predictive analytics"
+},
+{
+"kind": "tag",
+"slug": "presenting-sponsorship",
+"name": "Presenting Sponsorship"
+},
+{
+"kind": "tag",
+"slug": "privacy",
+"name": "Privacy"
+},
+{
+"kind": "tag",
+"slug": "privacy-concerns-with-facebook",
+"name": "Privacy concerns with Facebook"
+},
+{
+"kind": "tag",
+"slug": "private-message",
+"name": "Private message"
+},
+{
+"kind": "tag",
+"slug": "problem-solving",
+"name": "Problem solving"
+},
+{
+"kind": "tag",
+"slug": "product-integration",
+"name": "Product Integration"
+},
+{
+"kind": "tag",
+"slug": "product-management",
+"name": "Product management"
+},
+{
+"kind": "tag",
+"slug": "product-marketing",
+"name": "Product marketing"
+},
+{
+"kind": "tag",
+"slug": "promoted-posts",
+"name": "Promoted posts"
+},
+{
+"kind": "tag",
+"slug": "promotion",
+"name": "Promotion"
+},
+{
+"kind": "tag",
+"slug": "public-health",
+"name": "Public health"
+},
+{
+"kind": "tag",
+"slug": "public-relations",
+"name": "Public Relations"
+},
+{
+"kind": "tag",
+"slug": "public-relations-campaign",
+"name": "public relations campaign"
+},
+{
+"kind": "tag",
+"slug": "public-relations-for-development-organisations",
+"name": "Public relations for development organisations"
+},
+{
+"kind": "tag",
+"slug": "publishing",
+"name": "Publishing"
+},
+{
+"kind": "tag",
+"slug": "rbt",
+"name": "RBT"
+},
+{
+"kind": "tag",
+"slug": "reach",
+"name": "Reach"
+},
+{
+"kind": "tag",
+"slug": "recruitment",
+"name": "Recruitment"
+},
+{
+"kind": "tag",
+"slug": "recruitment-marketing",
+"name": "Recruitment marketing"
+},
+{
+"kind": "tag",
+"slug": "reels",
+"name": "Reels"
+},
+{
+"kind": "tag",
+"slug": "referral-marketing",
+"name": "Referral marketing"
+},
+{
+"kind": "tag",
+"slug": "reinforcement-learning-from-human-feedback",
+"name": "Reinforcement Learning from Human Feedback"
+},
+{
+"kind": "tag",
+"slug": "reputation",
+"name": "Reputation"
+},
+{
+"kind": "tag",
+"slug": "reputation-management",
+"name": "reputation management"
+},
+{
+"kind": "tag",
+"slug": "reputation-online",
+"name": "reputation online"
+},
+{
+"kind": "tag",
+"slug": "responsible",
+"name": "Responsible"
+},
+{
+"kind": "tag",
+"slug": "responsible-business-transformation",
+"name": "Responsible Business Transformation"
+},
+{
+"kind": "tag",
+"slug": "retention",
+"name": "Retention"
+},
+{
+"kind": "tag",
+"slug": "revenue-services",
+"name": "Revenue services"
+},
+{
+"kind": "tag",
+"slug": "risk-management",
+"name": "Risk management"
+},
+{
+"kind": "tag",
+"slug": "rlhf",
+"name": "RLHF"
+},
+{
+"kind": "tag",
+"slug": "rostam-azizi",
+"name": "Rostam Azizi"
+},
+{
+"kind": "tag",
+"slug": "safaricom",
+"name": "Safaricom"
+},
+{
+"kind": "tag",
+"slug": "sales",
+"name": "Sales"
+},
+{
+"kind": "tag",
+"slug": "sanitation",
+"name": "Sanitation"
+},
+{
+"kind": "tag",
+"slug": "search-engine",
+"name": "Search engine"
+},
+{
+"kind": "tag",
+"slug": "search-engine-marketing",
+"name": "Search engine marketing"
+},
+{
+"kind": "tag",
+"slug": "search-engine-optimization",
+"name": "Search engine optimization"
+},
+{
+"kind": "tag",
+"slug": "search-engine-results-page",
+"name": "Search engine results page"
+},
+{
+"kind": "tag",
+"slug": "semantic-web-technologies",
+"name": "semantic web technologies"
+},
+{
+"kind": "tag",
+"slug": "seo",
+"name": "SEO"
+},
+{
+"kind": "tag",
+"slug": "serp",
+"name": "SERP"
+},
+{
+"kind": "tag",
+"slug": "services-marketing",
+"name": "Services marketing"
+},
+{
+"kind": "tag",
+"slug": "short-video-clips",
+"name": "Short video clips"
+},
+{
+"kind": "tag",
+"slug": "shorts",
+"name": "Shorts"
+},
+{
+"kind": "tag",
+"slug": "siri",
+"name": "Siri"
+},
+{
+"kind": "tag",
+"slug": "skills-gap",
+"name": "Skills gap"
+},
+{
+"kind": "tag",
+"slug": "small-business",
+"name": "Small business"
+},
+{
+"kind": "tag",
+"slug": "smart-goals",
+"name": "SMART Goals"
+},
+{
+"kind": "tag",
+"slug": "smartphone",
+"name": "Smartphone"
+},
+{
+"kind": "tag",
+"slug": "sms",
+"name": "SMS"
+},
+{
+"kind": "tag",
+"slug": "social-and-behavior-change-communication",
+"name": "Social and behavior change communication"
+},
+{
+"kind": "tag",
+"slug": "social-commerce",
+"name": "Social commerce"
+},
+{
+"kind": "tag",
+"slug": "social-currency",
+"name": "Social currency"
+},
+{
+"kind": "tag",
+"slug": "social-media",
+"name": "Social Media"
+},
+{
+"kind": "tag",
+"slug": "social-media-audit",
+"name": "social media audit"
+},
+{
+"kind": "tag",
+"slug": "social-media-audit-template",
+"name": "social media audit template"
+},
+{
+"kind": "tag",
+"slug": "social-media-campaign",
+"name": "social media campaign"
+},
+{
+"kind": "tag",
+"slug": "social-media-campaigns",
+"name": "Social media campaigns"
+},
+{
+"kind": "tag",
+"slug": "social-media-channels",
+"name": "social media channels"
+},
+{
+"kind": "tag",
+"slug": "social-media-for-kids",
+"name": "Social media for kids"
+},
+{
+"kind": "tag",
+"slug": "social-media-marketing",
+"name": "Social media marketing"
+},
+{
+"kind": "tag",
+"slug": "social-media-marketing-strategy",
+"name": "social media marketing strategy"
+},
+{
+"kind": "tag",
+"slug": "social-media-measurement",
+"name": "Social media measurement"
+},
+{
+"kind": "tag",
+"slug": "social-media-optimization",
+"name": "Social media optimization"
+},
+{
+"kind": "tag",
+"slug": "social-media-platform",
+"name": "social media platform"
+},
+{
+"kind": "tag",
+"slug": "social-media-platforms",
+"name": "Social media platforms"
+},
+{
+"kind": "tag",
+"slug": "social-media-posts",
+"name": "social media posts"
+},
+{
+"kind": "tag",
+"slug": "social-media-presence",
+"name": "social media presence"
+},
+{
+"kind": "tag",
+"slug": "social-media-profiles",
+"name": "social media profiles"
+},
+{
+"kind": "tag",
+"slug": "social-media-safety",
+"name": "Social media safety"
+},
+{
+"kind": "tag",
+"slug": "social-media-strategy",
+"name": "social media strategy"
+},
+{
+"kind": "tag",
+"slug": "social-network-advertising",
+"name": "Social network advertising"
+},
+{
+"kind": "tag",
+"slug": "social-networking-services",
+"name": "Social networking services"
+},
+{
+"kind": "tag",
+"slug": "social-networks",
+"name": "Social networks"
+},
+{
+"kind": "tag",
+"slug": "social-software",
+"name": "Social software"
+},
+{
+"kind": "tag",
+"slug": "software",
+"name": "Software"
+},
+{
+"kind": "tag",
+"slug": "spamming",
+"name": "Spamming"
+},
+{
+"kind": "tag",
+"slug": "spoken-word",
+"name": "Spoken word"
+},
+{
+"kind": "tag",
+"slug": "sponsored-segments",
+"name": "Sponsored Segments"
+},
+{
+"kind": "tag",
+"slug": "spotify",
+"name": "Spotify"
+},
+{
+"kind": "tag",
+"slug": "spy-changers",
+"name": "Spy Changers"
+},
+{
+"kind": "tag",
+"slug": "squeeze-page",
+"name": "Squeeze page"
+},
+{
+"kind": "tag",
+"slug": "stack",
+"name": "Stack"
+},
+{
+"kind": "tag",
+"slug": "stakeholder",
+"name": "Stakeholder"
+},
+{
+"kind": "tag",
+"slug": "stakeholder-engagement",
+"name": "Stakeholder engagement"
+},
+{
+"kind": "tag",
+"slug": "stories",
+"name": "Stories"
+},
+{
+"kind": "tag",
+"slug": "storytelling",
+"name": "Storytelling"
+},
+{
+"kind": "tag",
+"slug": "storytelling-for-nonprofits-and-smes",
+"name": "Storytelling for nonprofits and SMEs"
+},
+{
+"kind": "tag",
+"slug": "strategic-communication",
+"name": "Strategic communication"
+},
+{
+"kind": "tag",
+"slug": "strategic-communication-goals-for-smes",
+"name": "Strategic communication goals for SMEs"
+},
+{
+"kind": "tag",
+"slug": "strategic-communications-for-smes",
+"name": "Strategic communications for SMEs"
+},
+{
+"kind": "tag",
+"slug": "strategic-communications-kenya",
+"name": "Strategic communications Kenya"
+},
+{
+"kind": "tag",
+"slug": "strategic-management",
+"name": "Strategic management"
+},
+{
+"kind": "tag",
+"slug": "subscribers",
+"name": "Subscribers"
+},
+{
+"kind": "tag",
+"slug": "sustainability",
+"name": "Sustainability"
+},
+{
+"kind": "tag",
+"slug": "sustainable",
+"name": "Sustainable"
+},
+{
+"kind": "tag",
+"slug": "sustainable-design",
+"name": "Sustainable design"
+},
+{
+"kind": "tag",
+"slug": "sustainable-development",
+"name": "Sustainable development"
+},
+{
+"kind": "tag",
+"slug": "sustainable-products",
+"name": "Sustainable products"
+},
+{
+"kind": "tag",
+"slug": "sustainable-urban-planning",
+"name": "Sustainable urban planning"
+},
+{
+"kind": "tag",
+"slug": "tableau",
+"name": "Tableau"
+},
+{
+"kind": "tag",
+"slug": "target-audience",
+"name": "Target audience"
+},
+{
+"kind": "tag",
+"slug": "target-market",
+"name": "Target market"
+},
+{
+"kind": "tag",
+"slug": "targeted-advertising",
+"name": "Targeted advertising"
+},
+{
+"kind": "tag",
+"slug": "tax",
+"name": "Tax"
+},
+{
+"kind": "tag",
+"slug": "technology",
+"name": "Technology"
+},
+{
+"kind": "tag",
+"slug": "text-messaging",
+"name": "Text messaging"
+},
+{
+"kind": "tag",
+"slug": "the-economist",
+"name": "The Economist"
+},
+{
+"kind": "tag",
+"slug": "the-nairobi-trio",
+"name": "The Nairobi Trio"
+},
+{
+"kind": "tag",
+"slug": "the-woman-king",
+"name": "The Woman King"
+},
+{
+"kind": "tag",
+"slug": "threads",
+"name": "Threads"
+},
+{
+"kind": "tag",
+"slug": "tiktok",
+"name": "Tiktok"
+},
+{
+"kind": "tag",
+"slug": "touchpoint",
+"name": "Touchpoint"
+},
+{
+"kind": "tag",
+"slug": "traditional-media",
+"name": "Traditional media"
+},
+{
+"kind": "tag",
+"slug": "transformers-alternators",
+"name": "Transformers Alternators"
+},
+{
+"kind": "tag",
+"slug": "twitter",
+"name": "Twitter"
+},
+{
+"kind": "tag",
+"slug": "twitter-analytics",
+"name": "Twitter Analytics"
+},
+{
+"kind": "tag",
+"slug": "twitter-usage",
+"name": "Twitter usage"
+},
+{
+"kind": "tag",
+"slug": "user-generated-content",
+"name": "User-generated content"
+},
+{
+"kind": "tag",
+"slug": "using-ai-in-communications-while-keeping-a-human-voice",
+"name": "Using AI in communications while keeping a human voice"
+},
+{
+"kind": "tag",
+"slug": "value-proposition",
+"name": "Value proposition"
+},
+{
+"kind": "tag",
+"slug": "video-marketing",
+"name": "Video marketing"
+},
+{
+"kind": "tag",
+"slug": "video-production",
+"name": "Video production"
+},
+{
+"kind": "tag",
+"slug": "video-software",
+"name": "Video software"
+},
+{
+"kind": "tag",
+"slug": "videos",
+"name": "Videos"
+},
+{
+"kind": "tag",
+"slug": "videotelephony",
+"name": "Videotelephony"
+},
+{
+"kind": "tag",
+"slug": "viral-marketing",
+"name": "viral marketing"
+},
+{
+"kind": "tag",
+"slug": "virtual-and-augmented-reality",
+"name": "Virtual and augmented reality"
+},
+{
+"kind": "tag",
+"slug": "virtual-engagement",
+"name": "Virtual engagement"
+},
+{
+"kind": "tag",
+"slug": "virtual-reality",
+"name": "Virtual reality"
+},
+{
+"kind": "tag",
+"slug": "visual-search",
+"name": "Visual search"
+},
+{
+"kind": "tag",
+"slug": "voice-search",
+"name": "Voice search"
+},
+{
+"kind": "tag",
+"slug": "voice-search-optimization",
+"name": "Voice search optimization"
+},
+{
+"kind": "tag",
+"slug": "vox-media",
+"name": "vox media"
+},
+{
+"kind": "tag",
+"slug": "vr",
+"name": "VR"
+},
+{
+"kind": "tag",
+"slug": "web-1-0",
+"name": "web 1.0"
+},
+{
+"kind": "tag",
+"slug": "web-2-0",
+"name": "Web 2.0"
+},
+{
+"kind": "tag",
+"slug": "web-3-0",
+"name": "web 3.0"
+},
+{
+"kind": "tag",
+"slug": "web-crawler",
+"name": "Web crawler"
+},
+{
+"kind": "tag",
+"slug": "web-design",
+"name": "Web design"
+},
+{
+"kind": "tag",
+"slug": "web-search-engine",
+"name": "Web search engine"
+},
+{
+"kind": "tag",
+"slug": "web-services",
+"name": "Web services"
+},
+{
+"kind": "tag",
+"slug": "web-strategy",
+"name": "Web strategy"
+},
+{
+"kind": "tag",
+"slug": "webinars",
+"name": "webinars"
+},
+{
+"kind": "tag",
+"slug": "website",
+"name": "website"
+},
+{
+"kind": "tag",
+"slug": "website-articles",
+"name": "Website articles"
+},
+{
+"kind": "tag",
+"slug": "whatsapp",
+"name": "WhatsApp"
+},
+{
+"kind": "tag",
+"slug": "whatsapp-communities",
+"name": "WhatsApp communities"
+},
+{
+"kind": "tag",
+"slug": "why-communication-matters-for-funding",
+"name": "Why communication matters for funding"
+},
+{
+"kind": "tag",
+"slug": "why-consistency-matters-in-communication",
+"name": "Why consistency matters in communication"
+},
+{
+"kind": "tag",
+"slug": "why-earned-media-matters-for-ai-visibility",
+"name": "Why earned media matters for AI visibility"
+},
+{
+"kind": "tag",
+"slug": "why-good-organisations-go-unnoticed",
+"name": "Why good organisations go unnoticed"
+},
+{
+"kind": "tag",
+"slug": "world-wide-web",
+"name": "World Wide Web"
+},
+{
+"kind": "tag",
+"slug": "writers",
+"name": "Writers"
+},
+{
+"kind": "tag",
+"slug": "x",
+"name": "X"
+},
+{
+"kind": "tag",
+"slug": "youtube",
+"name": "YouTube"
+}
+]

@@ -1,0 +1,198 @@
+{
+ "name": "Crowdol",
+ "legalName": "Crowdol Ltd",
+ "url": "https://crowdol.com",
+ "tagline": "Shaping Your Influence",
+ "description": "Crowdol is a strategic communications, public relations and marketing consultancy in Kisumu, Kenya. We help organisations decide what to say, to whom, and why.",
+ "founded": "2011",
+ "email": "hello@crowdol.com",
+ "phone": "+254 118 257 778",
+ "whatsapp": "+254118257778",
+ "address": {
+  "locality": "Kisumu",
+  "region": "Kisumu County",
+  "country": "KE"
+ },
+ "hours": "Mo-Sa 08:00-18:00",
+ "booking": "https://cal.com/crowdol/30min",
+ "pulse": "https://pulse.crowdol.com",
+ "social": {
+  "linkedin": "https://linkedin.com/company/crowdol/"
+ },
+ "aiCrawlers": true,
+ "divisions": [
+  {
+   "slug": "strategic-communications-consultancy",
+   "name": "Strategic Communications Consultancy",
+   "line": "Strategies, audits, positioning, internal and executive communications, and training.",
+   "product": "The Communications Blueprint",
+   "productSlug": "the-communications-blueprint"
+  },
+  {
+   "slug": "public-relations-reputation-management",
+   "name": "Public Relations and Reputation Management",
+   "line": "Media relations, crisis protocols, reputation monitoring and advice.",
+   "product": "Reputation Shield",
+   "productSlug": "the-reputation-shield"
+  },
+  {
+   "slug": "marketing-and-brand-development",
+   "name": "Marketing and Brand Development",
+   "line": "Brand assessment, positioning, marketing strategy, digital campaigns and lead generation.",
+   "product": "Brand360",
+   "productSlug": "brand360"
+  },
+  {
+   "slug": "digital-media-and-content-production",
+   "name": "Digital Media and Content Production",
+   "line": "Photography, video, written stories and social media content.",
+   "product": "The Storytelling Studio",
+   "productSlug": "the-storytelling-studio"
+  },
+  {
+   "slug": "development-communications-and-advocacy",
+   "name": "Development Communications and Advocacy",
+   "line": "Project communications, beneficiary documentation and donor visibility.",
+   "product": "Impact in Focus",
+   "productSlug": "impact-in-focus"
+  },
+  {
+   "slug": "events-campaigns-experiential-marketing",
+   "name": "Events, Campaigns and Experiential Marketing",
+   "line": "Campaign strategy, identity, media relations, digital publicity and event coverage.",
+   "product": "Campaign360",
+   "productSlug": "campaign360-communications-strategy"
+  }
+ ],
+ "clients": [
+  {
+   "name": "GIZ",
+   "logo": "/wp-content/uploads/2026/11/giz-Logo_1-1.webp",
+   "url": "https://giz.de"
+  },
+  {
+   "name": "Mixa Nutrition",
+   "logo": "/wp-content/uploads/2026/11/MIXA-PNG-e1796041514903.webp",
+   "url": "https://mixanutrition.com/"
+  },
+  {
+   "name": "Mega Properties",
+   "logo": "/wp-content/uploads/2026/11/Logo-e1796041563307.webp",
+   "url": "https://megaproperties.co.ke"
+  },
+  {
+   "name": "Zuriama",
+   "logo": "/wp-content/uploads/2026/11/Zuriama-Logo-3.webp",
+   "url": ""
+  },
+  {
+   "name": "Talanta Africa",
+   "logo": "/wp-content/uploads/2026/11/Talanta-Africa.webp",
+   "url": "https://talanta-africa.org/"
+  },
+  {
+   "name": "WISEHUB Foundation",
+   "logo": "/wp-content/uploads/2026/11/Wise-Logo-e1796041607831.webp",
+   "url": "https://wisehubfoundation.org/"
+  }
+ ],
+ "testimonials": [
+  {
+   "quote": "Before working with Crowdol, we were posting on social media without any real direction. We had a good product but customers did not understand what made us different. Crowdol helped us define our brand, identify our target customers and build a marketing plan that actually works. Within three months, our enquiries increased significantly and we finally have a clear picture of where our business is going.",
+   "name": "Grace Achieng' Odhiambo",
+   "role": "Managing Director",
+   "verified": false
+  },
+  {
+   "quote": "We had been implementing an education programme for two years, but we struggled to communicate our results to donors and the public. Crowdol worked with us from the start of a new project, documenting stories and capturing outcomes as they happened. The final communications package was outstanding. Our donors were impressed, and we secured additional funding for the next phase. Crowdol understands the development sector.",
+   "name": "Dr. Samuel Ouma",
+   "role": "Programme Director",
+   "verified": false
+  },
+  {
+   "quote": "We engaged Crowdol after facing some negative media coverage. Their team responded calmly, helped us develop a clear response strategy and managed the situation professionally. Since then, we have continued with their Reputation Shield programme. The monthly reports give us a clear picture of how we are perceived, and we feel prepared for any future challenges.",
+   "name": "Sarah Mwangi",
+   "role": "Head of Corporate Affairs",
+   "verified": false
+  },
+  {
+   "quote": "We needed a clear communications strategy to engage citizens, stakeholders and development partners. Crowdol delivered a comprehensive Blueprint that gave us a practical roadmap. Their team took time to understand our mandate, our audiences and our challenges. The final document has become our reference for all communication decisions.",
+   "name": "Joseph Otieno",
+   "role": "Director of Communications",
+   "verified": false
+  }
+ ],
+ "redirects": [
+  [
+   "/shop/",
+   "/services/",
+   301
+  ],
+  [
+   "/my-account/",
+   "https://pulse.crowdol.com/app/",
+   301
+  ],
+  [
+   "/contact/",
+   "/contacts/",
+   301
+  ],
+  [
+   "/contact-us/",
+   "/contacts/",
+   301
+  ],
+  [
+   "/our-services/*",
+   "/services/",
+   301
+  ],
+  [
+   "/digital-marketing-strategy/",
+   "/marketing-and-brand-development/",
+   301
+  ],
+  [
+   "/blog/",
+   "/insights/",
+   301
+  ],
+  [
+   "/how-to-handle-a-pr-crisis-before-it-escalates/",
+   "/how-to-respond-to-negative-media-coverage/",
+   301
+  ],
+  [
+   "/getting-teamwork-right-at-the-top/",
+   "/the-communications-blueprint-roadmap/",
+   301
+  ],
+  [
+   "/when-sustainability-requires-dramatic-changelisteningefficiency/",
+   "/sustainability-requires-dramatic-change/",
+   301
+  ],
+  [
+   "/event-communications/",
+   "/campaign360-communications/",
+   301
+  ]
+ ],
+ "retired": [
+  "how-to-handle-a-pr-crisis-before-it-escalates",
+  "getting-teamwork-right-at-the-top",
+  "when-sustainability-requires-dramatic-changelisteningefficiency",
+  "event-communications"
+ ],
+ "webinar": {
+  "episode": "Episode 01",
+  "title": "Closing the Communications Gap",
+  "start": "2027-01-19T10:00:00+03:00",
+  "end": "2027-01-19T11:30:00+03:00",
+  "platform": "Google Meet",
+  "price": "Free",
+  "open": true,
+  "joinNote": "We email the Google Meet link to everyone registered the day before, and again an hour before we start."
+ }
+}
