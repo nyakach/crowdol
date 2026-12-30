@@ -84,7 +84,7 @@ service cloud.firestore {
       allow read: if market();
       allow create: if market() && nd().status == 'draft' && nd().subject is string && nd().subject.size() <= 150 && nd().html is string && nd().html.size() < 500000;
       allow update: if market() && od().status in ['draft', 'scheduled', 'cancelled']
-        && nd().diff(od()).affectedKeys().hasOnly(['subject', 'preheader', 'fromName', 'replyTo', 'html', 'audience', 'postId', 'updatedBy', 'updatedAt', 'status', 'createdBy', 'createdAt'])
+        && nd().diff(od()).affectedKeys().hasOnly(['subject', 'preheader', 'fromName', 'replyTo', 'html', 'image', 'audience', 'postId', 'updatedBy', 'updatedAt', 'status', 'createdBy', 'createdAt'])
         && (nd().status == 'draft' || nd().status == od().status) && nd().html.size() < 500000;
       allow delete: if market() && od().status in ['draft', 'cancelled'];
     }

@@ -9,9 +9,17 @@ export async function audience(F, c) {
   const tags = c.audience?.tags || [];
   return snap.docs.map(d => ({ id: d.id, ...d.data() })).filter(s => !tags.length || (s.tags || []).some(t => tags.includes(t))).sort((a, b) => a.id.localeCompare(b.id));
 }
+const attr = v => String(v || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+/** The campaign's main image (1.14), at the top of the email; only site paths or https addresses, so nothing odd ends up in the email. */
+export function banner(c) {
+  const u = c.image && String(c.image.url || ''); if (!u || !/^(\/[^\s"<>]*|https:\/\/[^\s"<>]+)$/.test(u)) return '';
+  const link = /^https?:\/\/[^\s"<>]+$/.test(c.image.link || '') ? c.image.link : '';
+  const im = `<img src="${attr(u)}" alt="${attr(c.image.alt)}" width="544">`;
+  return `<p>${link ? `<a href="${attr(link)}">${im}</a>` : im}</p>`;
+}
 export function message(c, s, opts = {}) {
   const unsub = `${SITE}/.netlify/functions/unsubscribe?s=${s.id}&t=${sign('unsub', s.id)}&c=${encodeURIComponent(c.id)}`;
-  const html = layout({ html: personal(c.html, s), preheader: c.preheader, footer: c.footer, unsubscribe: unsub });
+  const html = layout({ html: banner(c) + personal(c.html, s), preheader: c.preheader, footer: c.footer, unsubscribe: unsub });
   return { from: fromWith(c.fromName), to: s.email, reply_to: c.replyTo || 'hello@crowdol.com', subject: (opts.test ? '[Test] ' : '') + c.subject, html, text: toText(personal(c.html, s)) + `\n\nUnsubscribe: ${unsub}`,
     headers: { 'List-Unsubscribe': `<${unsub}>`, 'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click' },
     tags: opts.test ? [{ name: 'kind', value: 'test' }] : [{ name: 'campaign', value: String(c.id).replace(/[^\w-]/g, '_') }, { name: 'sub', value: s.id }] };

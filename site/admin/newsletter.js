@@ -98,6 +98,14 @@ export async function campaignEdit(main, id, go, uploadImage) {
   const subj = el('input', { type: 'text', value: c.subject, maxlength: 150 }), pre = el('input', { type: 'text', value: c.preheader || '', maxlength: 150 });
   const fromName = el('input', { type: 'text', value: c.fromName || 'Crowdol', maxlength: 60 }), reply = el('input', { type: 'email', value: c.replyTo || 'hello@crowdol.com' });
   const ed = richEditor(c.html, { pickImage: () => pickMedia(uploadImage) });
+  // 1.14: a main image at the top of the email (a banner or poster), chosen from Media or uploaded, with an optional link
+  let img = c.image && c.image.url ? { ...c.image } : null;
+  const imgLink = el('input', { type: 'url', value: img?.link || '', placeholder: 'https://crowdol.com/…' });
+  const imgBox = el('div', { class: 'camp-img' });
+  const drawImg = () => imgBox.replaceChildren(img ? el('img', { src: img.url, alt: img.alt || '', style: 'max-width:100%;height:auto;display:block;border-radius:6px;margin:0 0 8px' }) : el('p', { class: 'hint', text: 'No main image. It appears at the top of the email, above the text.' }),
+    el('div', { class: 'row' }, el('button', { type: 'button', class: 'ghost sm', text: img ? 'Change image' : 'Attach image', onclick: async () => { const m = await pickMedia(uploadImage); if (m) { img = { url: m.url, alt: m.alt || '' }; drawImg(); } } }),
+      img ? el('button', { type: 'button', class: 'link danger', text: 'Remove', onclick: () => { img = null; drawImg(); } }) : null));
+  drawImg();
   let subs = []; try { subs = (await getDocs(collection(db, 'subscribers'))).docs.map(d => d.data()).filter(s => s.status === 'subscribed'); } catch (e) { }
   const tags = [...new Set(subs.flatMap(s => s.tags || []))].sort();
   const tagBox = el('div', { class: 'checklist' }, tags.length ? tags.map(t => el('label', {}, el('input', { type: 'checkbox', value: t, checked: (c.audience?.tags || []).includes(t) ? true : null, onchange: () => drawCount() }), ` ${t} (${subs.filter(s => (s.tags || []).includes(t)).length})`)) : el('p', { class: 'hint', text: 'No lists yet: the campaign goes to everyone subscribed.' }));
@@ -106,7 +114,7 @@ export async function campaignEdit(main, id, go, uploadImage) {
   const drawCount = () => { const t = chosen(); countEl.textContent = `Goes to ${t.length ? subs.filter(s => (s.tags || []).some(x => t.includes(x))).length : subs.length} confirmed subscribers.`; };
   drawCount();
   const sendAt = el('input', { type: 'datetime-local' });
-  const data = () => ({ subject: subj.value.trim(), preheader: pre.value.trim(), fromName: fromName.value.trim() || 'Crowdol', replyTo: reply.value.trim(), html: cleanHtml(ed.get()), audience: { tags: chosen() }, postId: c.postId || null, updatedBy: email(), updatedAt: serverTimestamp() });
+  const data = () => ({ subject: subj.value.trim(), preheader: pre.value.trim(), fromName: fromName.value.trim() || 'Crowdol', replyTo: reply.value.trim(), html: cleanHtml(ed.get()), image: img ? { url: img.url, alt: (img.alt || '').slice(0, 200), link: /^https?:\/\//.test(imgLink.value.trim()) ? imgLink.value.trim().slice(0, 500) : '' } : null, audience: { tags: chosen() }, postId: c.postId || null, updatedBy: email(), updatedAt: serverTimestamp() });
   const save = async (quiet) => { if (!subj.value.trim()) { toast('Add a subject line.', true); return false; }
     try { await setDoc(doc(db, 'campaigns', c.id), { ...data(), status: c.status === 'scheduled' ? 'scheduled' : 'draft', createdBy: c.createdBy || email(), createdAt: c.createdAt || serverTimestamp() }, { merge: true }); if (!quiet) toast('Saved'); if (isNew) history.replaceState(null, '', '#/campaigns/' + c.id); return true; }
     catch (e) { toast(friendly(e), true); return false; } };
@@ -123,7 +131,9 @@ export async function campaignEdit(main, id, go, uploadImage) {
     c.status === 'sent' || c.status === 'sending' ? el('section', { class: 'panel stats' }, el('h2', { text: 'Results' }), el('dl', { class: 'kv' },
       ...[['Sent', st.sent || 0], ['Delivered', st.delivered || 0], ['Opened', st.sent ? pct(st.opened, st.sent) : '—'], ['Clicked', st.sent ? pct(st.clicked, st.sent) : '—'], ['Bounced', st.bounced || 0], ['Unsubscribed', st.unsubscribed || 0], ['Marked as spam', st.complained || 0]].flatMap(([k, v]) => [el('dt', { text: k }), el('dd', { text: String(v) })])),
       el('p', { class: 'hint', text: 'Opens are approximate: some email apps block the tracking image, and others open every email automatically.' })) : null,
-    el('div', { class: 'edit-grid' }, el('div', { class: 'edit-main' }, field('Subject line', subj, 'Under 60 characters reads best on phones.'), field('Preview text', pre, 'Shown after the subject in most inboxes.'), ed.node,
+    el('div', { class: 'edit-grid' }, el('div', { class: 'edit-main' }, field('Subject line', subj, 'Under 60 characters reads best on phones.'), field('Preview text', pre, 'Shown after the subject in most inboxes.'),
+      el('section', { class: 'panel' }, el('h2', { text: 'Main image' }), imgBox, field('Image links to (optional)', imgLink, 'Where people go when they tap the image.')),
+      ed.node,
       el('p', { class: 'hint', text: 'Every email gets the Crowdol header, your address in Kisumu, why the person is receiving it and an unsubscribe link automatically. Write {{name}} to greet people by name.' })),
       el('aside', { class: 'side-panels' }, el('section', { class: 'panel' }, el('h2', { text: 'Sending' }),
         field('From name', fromName), field('Replies go to', reply), el('h3', { text: 'Who gets it' }), tagBox, countEl,
@@ -131,6 +141,7 @@ export async function campaignEdit(main, id, go, uploadImage) {
           el('button', { type: 'button', class: 'ghost', text: 'Save draft', onclick: () => save() }), el('button', { type: 'button', class: 'ghost', text: 'Send a test', onclick: test }),
           el('button', { type: 'button', text: 'Send now', onclick: () => send(false) }), field('Or send later', sendAt), el('button', { type: 'button', class: 'ghost', text: 'Schedule', onclick: () => send(true) }),
           c.status === 'scheduled' ? el('button', { type: 'button', class: 'link danger', text: 'Cancel the schedule', onclick: cancel }) : null)))));
+  if (locked) main.querySelectorAll('.camp-img button').forEach(x => { x.disabled = true; });
   if (locked) main.querySelectorAll('input, textarea, .rte-area').forEach(x => { x.disabled = true; x.contentEditable = 'false'; });
 }
 

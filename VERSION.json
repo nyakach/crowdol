@@ -1,8 +1,8 @@
 {
  "app": "Crowdol website",
  "major": 1,
- "iteration": 13,
- "version": "1.13",
+ "iteration": 14,
+ "version": "1.14",
  "date": "2026-12-30",
  "history": [
   {
@@ -74,6 +74,11 @@
    "version": "1.13",
    "date": "2026-12-30",
    "note": "Subscriber CSV import: one read and one batched write per 100 people, so large files finish inside Netlify's time limit; progress shown, carries on from where it stopped; clearer message when the server takes too long"
+  },
+  {
+   "version": "1.14",
+   "date": "2026-12-30",
+   "note": "Campaigns: Main image panel (attach from Media or upload, optional link), shown at the top of the email and in tests; Firestore rules allow the image field"
   }
  ]
 }
