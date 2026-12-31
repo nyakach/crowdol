@@ -1,8 +1,8 @@
 {
  "app": "Crowdol website",
  "major": 1,
- "iteration": 14,
- "version": "1.14",
+ "iteration": 15,
+ "version": "1.15",
  "date": "2026-12-30",
  "history": [
   {
@@ -79,6 +79,11 @@
    "version": "1.14",
    "date": "2026-12-30",
    "note": "Campaigns: Main image panel (attach from Media or upload, optional link), shown at the top of the email and in tests; Firestore rules allow the image field"
+  },
+  {
+   "version": "1.15",
+   "date": "2026-12-31",
+   "note": "Installed as an app, the website and admin open on the blue Crowdol splash: app manifests with a blue background and maskable icons, and the splash screen shown in app mode"
   }
  ]
 }

@@ -1,3 +1,6 @@
+import { readFileSync as _rf } from 'node:fs';
+// the blue Crowdol splash, shown only when the site is opened as an installed app (1.15)
+const SPLASH = _rf(new URL('./splash.html', import.meta.url), 'utf8');
 // HTML for every kind of page on crowdol.com, with the search-engine and AI-answer markup each one needs.
 import { strip } from './sanitize.mjs';
 
@@ -68,14 +71,14 @@ ${o.article ? `<meta property="article:published_time" content="${iso(o.article.
 ${(o.article.section ? [o.article.section] : []).map(s => `<meta property="article:section" content="${esc(s)}">`).join('')}` : ''}
 ${o.markdown ? `<link rel="alternate" type="text/markdown" href="${esc(o.markdown)}" title="${esc(o.ogTitle || o.title)} (Markdown)">` : ''}
 <link rel="alternate" type="application/rss+xml" title="Crowdol Insights" href="${S.url}/feed/">
-<link rel="icon" href="/favicon.ico?v=${S.v}" sizes="any"><link rel="icon" type="image/png" href="/favicon.png?v=${S.v}"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=${S.v}">
+<link rel="icon" href="/favicon.ico?v=${S.v}" sizes="any"><link rel="icon" type="image/png" href="/favicon.png?v=${S.v}"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=${S.v}"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#1836B2">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..800,0..100;1,9..144,300..800,0..100&display=swap">
 <link rel="stylesheet" href="/assets/site.css?v=${S.v}">
 <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}</script>
 <script src="/assets/site.js?v=${S.v}" defer></script>
 </head>
-<body class="${o.bodyClass || ''}">
+<body class="${o.bodyClass || ''}">${SPLASH}
 <a class="skip" href="#main">Skip to content</a>
 ${header(S, o.path)}
 <main id="main">
