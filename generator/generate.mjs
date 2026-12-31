@@ -238,7 +238,7 @@ ${factsOf(S).lines.map(l => '- ' + l).join('\n')}
 - [Crowdol Pulse for AI assistants](${S.pulse}/llms.txt): what Pulse does, its levels and prices
 
 ## Crowdol platforms
-- [Crowdol Pulse](${S.pulse}/llms.txt): a free communications check and a workbench to plan, measure and prove communication work
+- [Crowdol Pulse](${S.pulse}/llms.txt): the communication workbench for African professionals: monitor, plan, measure, approve and prove your work in one place, starting with a free communications check
 - [Crowdol Soko](https://soko.crowdol.com/llms.txt): Kenya’s farm-to-market network for grains, pulses and dried foods, with every batch traced to the farmer and the plot
 - [Crowdolytics](https://analytics.crowdol.com/llms.txt): Kenyan development and societal data with the source on every number; first pack on the electorate ahead of the 2027 general election
 

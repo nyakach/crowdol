@@ -1,8 +1,8 @@
 {
  "app": "Crowdol website",
  "major": 1,
- "iteration": 15,
- "version": "1.15",
+ "iteration": 16,
+ "version": "1.16",
  "date": "2026-12-30",
  "history": [
   {
@@ -84,6 +84,11 @@
    "version": "1.15",
    "date": "2026-12-31",
    "note": "Installed as an app, the website and admin open on the blue Crowdol splash: app manifests with a blue background and maskable icons, and the splash screen shown in app mode"
+  },
+  {
+   "version": "1.16",
+   "date": "2026-12-31",
+   "note": "Crowdol Pulse described as the communication workbench for African professionals: monitor, plan, measure, approve and prove your work in one place (facts page, structured data, llms.txt)"
   }
  ]
 }

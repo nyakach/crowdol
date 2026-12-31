@@ -32,7 +32,7 @@ export function orgLd(S) {
     knowsAbout: ['Strategic communications', 'Public relations', 'Reputation management', 'Crisis communication', 'Marketing', 'Brand development', 'Content production', 'Development communications', 'Event communications', 'Digital marketing'],
     // Crowdol Pulse, so assistants connect the product to the company
     owns: { '@type': 'SoftwareApplication', '@id': (S.pulse || 'https://pulse.crowdol.com') + '/#app', name: 'Crowdol Pulse', url: (S.pulse || 'https://pulse.crowdol.com') + '/', applicationCategory: 'BusinessApplication', operatingSystem: 'Web',
-      description: 'The communication workbench for East African professionals: monitor, plan, measure, approve and prove your work in one place.' },
+      description: 'The communication workbench for African professionals: monitor, plan, measure, approve and prove your work in one place.' },
     makesOffer: [
       { '@type': 'Offer', itemOffered: { '@type': 'WebApplication', '@id': 'https://soko.crowdol.com/#app', name: 'Crowdol Soko', url: 'https://soko.crowdol.com/', applicationCategory: 'BusinessApplication', operatingSystem: 'Web',
         description: 'Kenya’s farm-to-market network for grains, pulses and dried foods: buyers, prices and transport, with every batch traced to the farmer and the plot.' } },
