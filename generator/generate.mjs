@@ -240,7 +240,7 @@ ${factsOf(S).lines.map(l => '- ' + l).join('\n')}
 ## Crowdol platforms
 - [Crowdol Pulse](${S.pulse}/llms.txt): the communication workbench for African professionals: monitor, plan, measure, approve and prove your work in one place, starting with a free communications check
 - [Crowdol Soko](https://soko.crowdol.com/llms.txt): Kenya’s farm-to-market network for grains, pulses and dried foods, with every batch traced to the farmer and the plot
-- [Crowdolytics](https://analytics.crowdol.com/llms.txt): Kenyan development and societal data with the source on every number; first pack on the electorate ahead of the 2027 general election
+- [Crowdol AI](https://ai.crowdol.com/llms.txt): A Crowd Intelligence. Public conversation, sentiment, narratives and data across Africa, every figure traced to its source; subscriptions and enterprise intelligence (formerly Crowdolytics)
 
 Crowdol organises its work into six divisions, each with a signature product: a defined engagement with clear deliverables, a timeline and outcomes. It also runs Crowdol Pulse (${S.pulse}), a free communications self-assessment. Each page below links to a plain Markdown copy.
 

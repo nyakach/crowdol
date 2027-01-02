@@ -36,8 +36,8 @@ export function orgLd(S) {
     makesOffer: [
       { '@type': 'Offer', itemOffered: { '@type': 'WebApplication', '@id': 'https://soko.crowdol.com/#app', name: 'Crowdol Soko', url: 'https://soko.crowdol.com/', applicationCategory: 'BusinessApplication', operatingSystem: 'Web',
         description: 'Kenya’s farm-to-market network for grains, pulses and dried foods: buyers, prices and transport, with every batch traced to the farmer and the plot.' } },
-      { '@type': 'Offer', itemOffered: { '@type': 'WebApplication', '@id': 'https://analytics.crowdol.com/#app', name: 'Crowdolytics', url: 'https://analytics.crowdol.com/', applicationCategory: 'ReferenceApplication', operatingSystem: 'Web',
-        description: 'Kenyan development and societal data with the source on every number: the electorate, the economy, public issues and sentiment.' } } ],
+      { '@type': 'Offer', itemOffered: { '@type': 'WebApplication', '@id': 'https://ai.crowdol.com/#app', name: 'Crowdol AI', alternateName: 'Crowdol AI: A Crowd Intelligence', url: 'https://ai.crowdol.com/', applicationCategory: 'BusinessApplication', operatingSystem: 'Web',
+        description: 'A crowd intelligence platform for Africa: public conversation, sentiment, narratives and data across 54 countries and many sectors, with every figure traced to its source. Subscriptions and enterprise intelligence.' } } ],
     subjectOf: { '@type': 'WebPage', url: S.url + '/facts/', name: 'Crowdol at a glance' },
     hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Crowdol services', itemListElement: (S.divisions || []).map(d => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: d.name, url: `${S.url}/${d.slug}/` } })) }
   };
