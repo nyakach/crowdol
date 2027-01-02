@@ -1,8 +1,8 @@
 {
  "app": "Crowdol website",
  "major": 1,
- "iteration": 17,
- "version": "1.17",
+ "iteration": 18,
+ "version": "1.18",
  "date": "2027-01-02",
  "history": [
   {
@@ -94,6 +94,11 @@
    "version": "1.17",
    "date": "2027-01-02",
    "note": "Crowdolytics is now Crowdol AI (ai.crowdol.com) in the platform listings for search engines and AI assistants."
+  },
+  {
+   "version": "1.18",
+   "date": "2027-01-02",
+   "note": "Crowdol AI listing: the tagline Intelligence of the People. Insight for the Future., and Crowdol AI Connect."
   }
  ]
 }
